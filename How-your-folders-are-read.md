@@ -29,7 +29,7 @@ Everything hangs on what the folder under the author holds:
 | audio files | a **book** |
 | several sub-folders | a **series**, and each sub-folder is a book |
 | sub-folders that are all `Disc 01`, `CD 2`, `Part 3`, `Tape 4`… | **one book**, its discs played in order as a single track list |
-| exactly one sub-folder | **one book**. A series of one has nothing to group, so the level is skipped |
+| exactly one sub-folder | **one book**. A series of one has nothing to group, so the level is skipped — but if sibling folders differ only by a volume number, their shared name becomes the series |
 
 Disc folders are recognised under a series folder too, so
 `Fantasy / Sanderson / Mistborn / The Final Empire / Disc 01…` is one book inside
@@ -63,7 +63,7 @@ of the count — `01/12`, or `001/120` for a book of a hundred-odd files. See
 | Shown as | Comes from |
 | --- | --- |
 | Genre, Author | the folder names |
-| Series | the series folder; where there is none, the `MVNM`, `TIT1` or `SERIES` frame in the files |
+| Series | the series folder; where there is none, sibling folders that differ only by a volume number, else the `MVNM`, `TIT1` or `SERIES` frame in the files |
 | Book title | the folder name (an album tag repeats across a whole series, so the folder wins) |
 | Narrator, Year, Description | the tags in the first file, or what you typed, or Google Books |
 | Cover | the artwork embedded in the files, else `cover.jpg`, `folder.jpg` or `front.jpg` next to them, else the app icon |
