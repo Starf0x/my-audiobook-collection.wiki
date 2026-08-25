@@ -52,10 +52,17 @@ A series comes from any of three places, and all of them look the same here:
   which is where audiobook taggers put it. The movement index, where the files
   carry one, decides the order.
 
-Each card names the series next to the author, with its number when there is one,
-and the author view still heads each series it runs into. Only a series *folder*
-decides where files live: the other two are read and shown, never written to
-disk. See [[How your folders are read]].
+Genres fold their series away. The arrow beside a genre opens and closes it
+without leaving the genre you are on, clicking the genre itself opens it, and
+which genres were open is remembered — the column comes back the way you left
+it. A genre with no series has no arrow.
+
+Each card names the series next to the cover on a line of its own, with the book
+number when the collection gives one, and so does every tile on the shelves. The
+author view still heads each series it runs into.
+
+Only a series *folder* decides where files live: the other two are read and
+shown, never written to disk. See [[How your folders are read]].
 
 ## Who is listening
 

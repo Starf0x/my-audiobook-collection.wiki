@@ -129,3 +129,8 @@ hour of work on a big share — so it runs **on the server**:
 
 Settings says where it stands whenever you open it: not started, how far along,
 how many books are still to go, or what the last run wrote.
+
+Only one tag write runs at a time, whoever asks: while the whole-collection run
+is going, *Write into MP3s* on a single book is refused with a reason rather than
+writing the same files twice over. Everything else — a lookup, applying metadata
+without writing it into the files — carries on as usual.
