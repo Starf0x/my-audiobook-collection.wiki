@@ -43,9 +43,9 @@ A series comes from any of three places, and all of them look the same here:
 
 * a **series folder**, e.g. `Fantasy / Brandon Sanderson / Mistborn / The Final Empire`
 * **sibling folder names**, when two or more folders under one author differ only
-  by a volume number: , , 
+  by a volume number: `The Dark Tower I`, `The Dark Tower II`, `The Dark Tower III`
   make the series *The Dark Tower*, in that order. Roman numerals, plain numbers
-  and  spellings all count; a volume that has no siblings does not, since
+  and `Book 2` spellings all count; a volume that has no siblings does not, since
   a title may simply end in a numeral, and a disc folder is never a volume.
 * the **files themselves**, for books filed straight under their author — the
   movement name (`MVNM`), the grouping frame (`TIT1`) or a `SERIES` text frame,
