@@ -106,6 +106,13 @@ pick a different one in the header dropdown.
 Change the host port in the container's settings; the WebUI link follows it. The
 port inside the container is 8523 unless `PORT` says otherwise.
 
+## The covers folder keeps growing
+
+Every time a book gets different artwork, the old image stays behind under its
+own name. **Settings → Tidy up unused covers** moves everything nothing points at
+into `covers/duplicates`, and offers to delete or zip that folder once it holds
+more than a thousand files. See [[Settings reference]].
+
 ## Where is my data?
 
 `/data` holds `library.db` (the collection, users, positions, listened marks, the

@@ -23,7 +23,7 @@ external service beyond the metadata lookup you enable yourself.
 | file newly downloaded books, and choose between two copies of one | [[Importing audiobooks]] |
 | reorganise or throw away | [[Moving and deleting]] |
 | let others use it without breaking it | [[Sharing with others]] |
-| know what every field does | [[Settings reference]] |
+| tidy up cover files, or read what a field does | [[Settings reference]] |
 | work out why something is off | [[Troubleshooting]] |
 
 ## The five-minute version

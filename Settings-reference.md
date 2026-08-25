@@ -36,6 +36,27 @@ Where new audiobooks arrive. **Browse…** picks it, and *Use as import folder* 
 the browser sets it. Leave it empty if you never import; the **Import** entry in
 the left column then simply says there is nothing set.
 
+## Cover files
+
+Cover images are stored in `/data/covers` under the name of the image itself, so
+a book that gets new artwork leaves its old file behind with nothing pointing at
+it. **Tidy up unused covers** goes through the folder and moves every cover file
+no book refers to into `covers/duplicates`, overwriting a file of the same name
+already there. It reports how many it moved and how many are still in use.
+
+A cover that comes from the book's own folder (`cover.jpg` next to the audio) is
+never involved: that file was never copied into `/data`.
+
+Once `covers/duplicates` holds more than **1000** files, it is worth a decision,
+so the button asks:
+
+* **OK** deletes those files.
+* **Cancel** keeps them, zipped into one `covers-<timestamp>.zip` beside them,
+  and removes the loose files. An archive made earlier is left alone.
+
+Nothing here touches a cover a book is using, and nothing touches your
+audiobooks.
+
 ## Tags in the MP3 files
 
 **Write tags into all MP3s** writes the metadata My Audiobook Collection holds into every MP3 of every
