@@ -52,6 +52,10 @@ A series comes from any of three places, and all of them look the same here:
   which is where audiobook taggers put it. The movement index, where the files
   carry one, decides the order.
 
+A series only shows up after a **scan**, since that is when the folders and the
+files are read. Books that were already in the library pick theirs up from a
+rescan, without their folders having to change.
+
 Genres fold their series away. The arrow beside a genre opens and closes it
 without leaving the genre you are on, clicking the genre itself opens it, and
 which genres were open is remembered — the column comes back the way you left

@@ -106,6 +106,17 @@ pick a different one in the header dropdown.
 Change the host port in the container's settings; the WebUI link follows it. The
 port inside the container is 8523 unless `PORT` says otherwise.
 
+## A series does not show up
+
+Scan the library. A series is worked out while scanning, so books that were
+already there need one pass before it appears — the folders do not have to
+change for that.
+
+If it still does not appear, the collection may not be saying it anywhere:
+[[How your folders are read]] lists the three places a series can come from.
+A series *folder* always works, and the **Series** field in *Edit metadata*
+makes one — filling it in for two books files them both under it.
+
 ## A book will not play, or plays silence
 
 Run **Check every book against the disk** in Settings. It opens every file and
