@@ -1,0 +1,112 @@
+# Metadata and tags
+
+Two different things can be true of a book: the app *shows* a year, and the
+files *carry* one. My Audiobook Collection keeps them apart, because the tags in
+the files are what every other player will read.
+
+## What the files carry
+
+Every card lists it, in green:
+
+> `In MP3: album, title, artist, album artist, narrator, genre, year, description, cover, track no`
+
+That badge is built during a scan by reading the tags out of the first file of
+the book. A book with only `album, artist` in there is missing the rest,
+whatever the card shows above the badge — My Audiobook Collection is showing you its database.
+
+Nine tags are treated as required: **album, title, artist, album artist, genre,
+year, description, cover, track no**. (Narrator is read and shown, but a book
+without one is not counted as untagged.)
+
+## Needs tags
+
+The **Needs tags** entry in the left column lists every book missing one of
+those, and splits the reason:
+
+![The Needs tags list](images/needs-tags.png)
+
+* **can be written now** — My Audiobook Collection already knows the value; it only has to go
+  into the files. *Write tags* does it per book, or *Write tags into all N* for
+  the whole list.
+* **needs a lookup first** — My Audiobook Collection does not have it either. *Find metadata*
+  from the same row, or type it in with *Edit metadata*.
+
+The count next to *Needs tags* is the number of books in that state, and it
+updates after every write.
+
+## Find metadata
+
+*Find metadata* on a card searches Google Books for the book's title and author
+(you can type your own search instead) and shows what came back.
+
+![A metadata lookup](images/find-metadata.png)
+
+Each result offers:
+
+* **Use metadata** — take the title, year, description, narrator and cover into
+  the database.
+* **Use + write into MP3s** — do that, and write the files as well.
+
+### The genre a result suggests
+
+Google answers with categories like `Fiction / Fantasy / Epic fantasy`. Each part
+is offered in a **Genre** dropdown next to the genre the book is filed under,
+which stays the default — nothing moves unless you pick something else. A
+suggestion with no folder yet is marked *new folder*.
+
+Picking one means what it says in this app: a genre is a folder, so the book
+**moves** into that genre's folder (created, and registered as a library folder,
+if it is new), keeping its author and series folders, its position and its
+listened marks — and the following tag write carries the new genre.
+
+### When Google is busy
+
+A `503` is retried after 10, 20 and 30 seconds, with the wait counting down in
+the dialog, before giving up. Other errors say what they are: a rejected key, a
+Books API that is not enabled for the key, a daily quota that is used up.
+
+You need an API key for any of this. See [[Settings reference]].
+
+## Edit metadata
+
+Everything by hand, when the lookup finds nothing useful:
+
+![Editing metadata](images/edit-metadata.png)
+
+Note that **Series** is a folder, so filling it in files the book under
+`genre / author / series / book`, and emptying it moves the book back up a level.
+The folder keeps its own name either way.
+
+**Save** stores it. **Save + write into MP3s** stores it and writes the files.
+
+## What a tag write puts in the files
+
+*Write into MP3s* on a card, *Save + write into MP3s* in the edit dialog and
+*Write tags into all MP3s* in Settings all write the same thing into every MP3 of
+the book:
+
+| Frame | Filled with |
+| --- | --- |
+| `TALB` album | the book title |
+| `TIT2` title | the book title — not "018 of 132": the track number does the ordering |
+| `TPE1` artist, `TPE2` album artist | the author |
+| `TCON` genre | the genre folder the book sits in |
+| `TYER` year | the year |
+| `COMM` comment | the description |
+| `APIC` picture | the cover |
+| `TCOM` composer | the narrator |
+| `TRCK` track | renumbered in playing order, zero padded: `01/12`, `001/120` |
+
+Points worth knowing:
+
+* Values My Audiobook Collection does not have are **left out**, never written empty, so a book
+  with no description does not end up with an empty comment frame that reads back
+  as "present".
+* Writing **merges**: frames you are not setting are left alone.
+* MP3 only. Other formats are read and played, never written.
+* A bar at the bottom follows the write, file by file, and the green badge is
+  rewritten from what actually landed in the files.
+
+*Write tags into all MP3s* in Settings does the whole collection, book by book,
+with the bar counting books rather than files. On a large library that takes a
+while; it is the one button worth starting and leaving alone.

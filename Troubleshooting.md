@@ -1,0 +1,114 @@
+# Troubleshooting
+
+## My authors are in the Genres column
+
+The library folder is one level too deep: you added a genre folder without
+ticking **Is a Genre**, so its authors were read as genres. A scan says so in the
+bar at the bottom:
+
+> *…/Fantasy looks like a single genre folder, so its authors are being filed as
+> genres. Tick "Is a Genre" behind it in Settings, or add the folder that contains
+> your genre folders instead.*
+
+Tick it, or add the parent folder instead, and scan again. Nothing on disk was
+touched — only the database was wrong.
+
+## Updating the container lost its paths, password and API key
+
+The template file `my-My-Audiobook-Collection.xml` in
+`/boot/config/plugins/dockerMan/templates-user/` is where Unraid keeps *your*
+settings for this container. Copying the repository's copy of that file over it
+replaces your values with empty defaults, and the next update then recreates the
+container without its paths.
+
+To put it back: **Docker → the container → Edit**, fill in the port, `/data`,
+`/audiobooks`, the import folder and the two variables again, then **Apply**.
+Nothing in `/data` or in your audiobooks was affected, so users, positions,
+listened marks and covers are all still there, and the collection comes straight
+back.
+
+Then leave the file alone: change settings in Unraid's form, not by copying the
+template again. Only copy it in on a server that does not have the container yet.
+
+## Nothing appears after a scan
+
+* Is a **library folder** set, and does it exist *inside the container*?
+  `/audiobooks`, not `/mnt/user/Audiobooks`.
+* Are the books three levels down (`genre / author / book`) or four with a
+  series? Two levels down needs **Is a Genre**.
+* Are the files one of `.mp3 .m4a .m4b .ogg .flac .opus`?
+* Does the bar at the bottom report an error? A permission problem on the share
+  shows up there.
+
+## A book turns up as a series, or a series as one book
+
+The rules are exact, and [[How your folders are read]] lists them. The usual
+cases:
+
+* a folder holding **one** sub-folder is read as one book, not a series of one
+* sub-folders all named `Disc 01`, `CD 2`, `Part 3` are read as one book with all
+  its discs in order
+* anything else with several sub-folders is a series
+
+## Find metadata says there is no API key
+
+`GOOGLE_API_KEY` is not set on the container, or it was set and the container was
+not restarted. It is set on the container only — there is no field for it in
+Settings. See [[Settings reference]].
+
+Other messages from a lookup mean what they say: a rejected key, a Books API that
+is not enabled for that key, an IP restriction on the key, or a daily quota that
+is used up. A `503` is Google being busy; it is retried after 10, 20 and 30
+seconds before it gives up.
+
+## The tags did not change
+
+* Tag writing is **MP3 only**. An `.m4b` is read and played, never written.
+* Is the `/audiobooks` mount read/write? Read-only is exactly what a silent
+  failure looks like.
+* The green badge is rebuilt from what actually landed in the files, so if it
+  still lists fewer tags than you expected, the write did not take.
+
+## A cover will not update
+
+Covers are named after the image itself and served with a long cache time, so a
+*different* image always gets a new URL — but a browser that already has the page
+open may keep showing the old one until a reload. Ctrl+F5 settles it.
+
+## A button in the header is missing, or an old one is still there
+
+The page is cached in your browser. Reload with Ctrl+F5 after an update. If a
+control you expect from the release notes is still missing after that, the
+container itself is still running an older image — **Force update** in the Docker
+tab's Advanced View.
+
+## Browsing feels slow
+
+* The page reads its lists on open; a very large import folder used to be read on
+  every page load and no longer is.
+* Covers are cached for a week, so the first visit after an update is the slow
+  one.
+* A scan running in the background competes with browsing on the same share.
+  Wait for the bar to finish.
+
+## Something is refused with "Only the admin can change things here"
+
+The browser has not unlocked. Press **Admin** on the listening page and enter the
+password, or open the admin page and unlock there. See [[Sharing with others]].
+
+## Two people hear each other's positions
+
+They are using the same name. Names are the only thing keeping positions apart —
+pick a different one in the header dropdown.
+
+## The port is already in use
+
+Change the host port in the container's settings; the WebUI link follows it. The
+port inside the container is 8523 unless `PORT` says otherwise.
+
+## Where is my data?
+
+`/data` holds `library.db` (the collection, users, positions, listened marks, the
+trash record and the replaced record) and `covers/`. Your audiobooks are never
+copied there. Losing `/data` costs you the positions and listened marks; a rescan
+rebuilds everything else.

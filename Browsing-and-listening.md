@@ -1,0 +1,74 @@
+# Browsing and listening
+
+My Audiobook Collection opens on shelves: what you were in the middle of, and
+what turned up last.
+
+![The landing shelves](images/home.png)
+
+Clicking a cover under **Continue listening** picks the book up where you left
+it. Clicking one under **Recently added** opens its author, so you can see the
+book in its place before starting it. **Home** in the Books column heading
+brings the shelves back.
+
+## Three columns
+
+Genres on the left, that genre's authors next to it, that author's books on the
+right, with everything the app knows about each one.
+
+![Genre, author and books](images/browsing.png)
+
+A card carries the cover, the title, the author, the series it belongs to, and:
+
+* a **♪ note** in front of the title — grey for not started, red for part-way
+  through, green for finished
+* badges for the year, the narrator and the playing time
+* a green badge listing which tags the **files themselves** carry, so metadata
+  that only exists in the database is visible as such — see
+  [[Metadata and tags]]
+* a **Listened** tick under the cover
+* the buttons: **▶ Play**, and (on the admin page) *Find metadata*,
+  *Write into MP3s*, *Edit metadata*, *Move…* and *Delete…*
+
+Books of a series are grouped under a `SERIES ·` heading and sort by title;
+books without one come first.
+
+## Who is listening
+
+Everything personal — where you are in each book, and which books you have
+finished — is kept per name. The name is picked once per browser and stored on
+the server, so the next visit, another browser or a phone can pick the same one
+from the dropdown in the header.
+
+![Who is listening](images/who-is-listening.png)
+
+A browser that has no name yet, or remembers a name the server does not know, is
+asked. Everyone else just picks their name in the header; the shelves, the notes
+and the counts follow immediately.
+
+## The player
+
+![Playing a book](images/player.png)
+
+Press **▶ Play** and the player appears at the bottom: cover, title, which track
+of how many, ordinary audio controls and a track list you can jump around in.
+
+* The position is saved every ten seconds while playing, on pause, and when the
+  page closes.
+* When a track ends the next one starts by itself.
+* Coming back to a book — from the shelves, the card, or another device
+  altogether — resumes at the saved second of the saved track.
+
+Nothing is downloaded to the browser in advance: the file is streamed with range
+requests, so skipping ahead in a two-hour file starts playing at once.
+
+## Marking a book listened
+
+The **Listened** tick under the cover sets the green note and moves the book from
+*not listened* to *listened* in the status line. It is per person, like the
+position. Untick it and the note goes back to grey, or to red if there is a
+position saved.
+
+## The status line
+
+Along the bottom: how many audiobooks, how many files, how many the current
+person has listened to, and how many they have not.

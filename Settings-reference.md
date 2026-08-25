@@ -1,0 +1,61 @@
+# Settings reference
+
+Everything in one dialog, on the admin page.
+
+![Settings](images/settings.png)
+
+## Library folders
+
+The folders that are scanned, as many as you like. **Browse…** walks the disk
+from inside the container, **Use as library** takes the folder you are standing
+in, and the **×** removes an entry (files are never touched).
+
+**Is a Genre** behind an entry says the folder *is* one genre rather than a
+folder holding genre folders. [[Setting up your library]] explains when you want
+which.
+
+Saving a changed list starts a scan by itself.
+
+## Admin password
+
+Guards everything that changes the collection. Four characters minimum; empty and
+save removes it again, after a confirmation. The line underneath always says
+where you stand: no password, a password set, or the password comes from the
+container template. See [[Sharing with others]].
+
+## Genres
+
+The genre folders it knows, with their paths, and a row to create one: the folder
+it goes in first, then the name. Creating a genre makes the folder, and adds it
+as a library folder when your libraries are single genre folders.
+[[Setting up your library]] has the details.
+
+## Import folder
+
+Where new audiobooks arrive. **Browse…** picks it, and *Use as import folder* in
+the browser sets it. Leave it empty if you never import; the **Import** entry in
+the left column then simply says there is nothing set.
+
+## Tags in the MP3 files
+
+**Write tags into all MP3s** writes the metadata My Audiobook Collection holds into every MP3 of every
+book. What it writes is in [[Metadata and tags]] — including the fact that it
+merges rather than overwrites, and never writes an empty frame.
+
+## Set on the container, not here
+
+| Variable | What it does |
+| --- | --- |
+| `GOOGLE_API_KEY` | the Google Books key, used by every lookup. It lives on the container and nowhere else — there is no field for it here, so there is no second copy to drift out of step, and it survives an emptied appdata folder |
+| `ADMIN_PASSWORD` | as above: when the template sets it, it wins over anything stored |
+| `PORT` | the port inside the container, 8523 by default |
+| `DATA_DIR` | where the database and covers live, `/data` by default |
+
+### Getting a Google Books key
+
+Google Cloud Console → *APIs & Services* → enable **Books API** → *Credentials* →
+*Create credentials* → *API key*. Put it in the container's `GOOGLE_API_KEY`
+(the Unraid template has a masked field for it) and restart the container.
+
+The Books API is free for this kind of use, and the app asks for at most five
+results per lookup.
