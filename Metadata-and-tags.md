@@ -118,6 +118,14 @@ Points worth knowing:
 * A bar at the bottom follows the write, file by file, and the green badge is
   rewritten from what actually landed in the files.
 
-*Write tags into all MP3s* in Settings does the whole collection, book by book,
-with the bar counting books rather than files. On a large library that takes a
-while; it is the one button worth starting and leaving alone.
+*Write tags into all MP3s* in Settings does the whole collection, and that is an
+hour of work on a big share — so it runs **on the server**:
+
+* closing the page does not stop it, and reopening the page picks the bar back up
+* **Stop** leaves it exactly where it is; the button then reads *Carry on writing
+  tags* and the run continues from the next book, not from the beginning
+* a container that restarts mid-run leaves the run **paused** with its place
+  kept, rather than starting the whole collection again on its own
+
+Settings says where it stands whenever you open it: not started, how far along,
+how many books are still to go, or what the last run wrote.

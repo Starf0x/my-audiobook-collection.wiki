@@ -74,9 +74,14 @@ audiobooks.
 
 ## Tags in the MP3 files
 
-**Write tags into all MP3s** writes the metadata My Audiobook Collection holds into every MP3 of every
-book. What it writes is in [[Metadata and tags]] — including the fact that it
-merges rather than overwrites, and never writes an empty frame.
+**Write tags into all MP3s** writes the metadata My Audiobook Collection holds
+into every MP3 of every book. What it writes is in [[Metadata and tags]] —
+including the fact that it merges rather than overwrites, and never writes an
+empty frame.
+
+It runs on the server, so you can close the page while it works, and it can be
+stopped and carried on: the line above the button says where it stands, and
+**Stop** appears next to it while it runs.
 
 ## Set on the container, not here
 
