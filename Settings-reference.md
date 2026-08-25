@@ -18,10 +18,10 @@ Saving a changed list starts a scan by itself.
 
 ## Admin password
 
-Guards everything that changes the collection. Four characters minimum; empty and
-save removes it again, after a confirmation. The line underneath always says
-where you stand: no password, a password set, or the password comes from the
-container template. See [[Sharing with others]].
+Not set here: the password is `ADMIN_PASSWORD` on the container, and the Unraid
+template has a masked field for it. This section says so, and the line underneath
+says where you stand — a password is set, or none is and anyone who opens the app
+can change everything. See [[Sharing with others]].
 
 ## Genres
 
@@ -68,7 +68,7 @@ merges rather than overwrites, and never writes an empty frame.
 | Variable | What it does |
 | --- | --- |
 | `GOOGLE_API_KEY` | the Google Books key, used by every lookup. It lives on the container and nowhere else — there is no field for it here, so there is no second copy to drift out of step, and it survives an emptied appdata folder |
-| `ADMIN_PASSWORD` | as above: when the template sets it, it wins over anything stored |
+| `ADMIN_PASSWORD` | the password that guards every change; changing it means changing it here and restarting |
 | `PORT` | the port inside the container, 8523 by default |
 | `DATA_DIR` | where the database and covers live, `/data` by default |
 

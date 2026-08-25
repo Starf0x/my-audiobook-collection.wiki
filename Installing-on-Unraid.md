@@ -39,8 +39,8 @@ form for you and makes updating one click afterwards.
 | Appdata | `/mnt/user/appdata/my-audiobook-collection` → `/data` | The database and the cover images. Keep this on fast storage. |
 | Audiobooks | `/mnt/user/Audiobooks` → `/audiobooks` | Your collection. Leave it **read/write** if you want to write tags, move or delete. |
 | Import folder | empty → `/import` | Where new audiobooks arrive. Leave it empty if you never import. |
-| Admin password | empty | Guards everything that changes the collection. See [[Sharing with others]]. |
-| Google Books API key | empty | For looking up missing metadata. See [[Metadata and tags]]. |
+| Admin password | empty | Guards everything that changes the collection, and the only place it is set. See [[Sharing with others]]. |
+| Google Books API key | empty | For looking up missing metadata, and the only place it is set. See [[Metadata and tags]]. |
 
 4. **Apply**. Unraid pulls the image and starts it.
 5. Open the WebUI, or `http://TOWER-IP:8523` directly.
@@ -97,7 +97,7 @@ services:
     ports:
       - "8523:8523"
     environment:
-      ADMIN_PASSWORD: ""      # both may be left out
+      ADMIN_PASSWORD: ""      # both may be left out; neither has a field in Settings
       GOOGLE_API_KEY: ""
     volumes:
       - ./data:/data

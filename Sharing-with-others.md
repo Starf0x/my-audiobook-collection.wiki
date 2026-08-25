@@ -16,8 +16,10 @@ button, which asks for the password and then opens the other page.
 
 ## Setting the password
 
-**Settings → Admin password** on the admin page, or `ADMIN_PASSWORD` in the
-container template (see [[Installing on Unraid]]). Four characters minimum.
+`ADMIN_PASSWORD` on the container — the Unraid template has a masked field for it
+(see [[Installing on Unraid]]). That is the only place it lives, so changing it
+means changing it there and restarting the container. Settings shows whether one
+is set; it cannot change it.
 
 Until a password is set, My Audiobook Collection behaves as a private install: whoever opens it
 can do anything. That is fine on a LAN you trust and wrong the moment you share
@@ -32,8 +34,8 @@ Once a password is set:
 * your browser stays unlocked for 30 days, or until you press **Lock**, which
   appears in the header next to the user dropdown.
 
-When the password comes from the container template, Settings says so and the
-field is not editable: the template owns it, so the two cannot drift apart.
+Restarting the container forgets which browsers had unlocked, so after a change
+everyone enters the new password once.
 
 ## What a listener can still do
 
