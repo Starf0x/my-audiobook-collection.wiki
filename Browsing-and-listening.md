@@ -50,16 +50,18 @@ A series comes from any of three places, and all of them look the same here:
 * the **files themselves**, for books filed straight under their author — the
   movement name (`MVNM`), the grouping frame (`TIT1`) or a `SERIES` text frame,
   which is where audiobook taggers put it. The movement index, where the files
-  carry one, decides the order.
+  carry one, decides the order. A tag that names the *volume* instead of the
+  series —  — is read as book 5 of *The Dark Tower*, so it joins
+  the other volumes rather than making a series of one.
 
 A series only shows up after a **scan**, since that is when the folders and the
 files are read. Books that were already in the library pick theirs up from a
 rescan, without their folders having to change.
 
-Genres fold their series away. The arrow beside a genre opens and closes it
-without leaving the genre you are on, clicking the genre itself opens it, and
-which genres were open is remembered — the column comes back the way you left
-it. A genre with no series has no arrow.
+Genres fold their series away. The **arrow** beside a genre opens and closes it,
+and nothing else does: clicking the name selects the genre and leaves the list as
+it was. Which genres were open is remembered, so the column comes back the way
+you left it, and a genre with no series has no arrow.
 
 Each card names the series next to the cover on a line of its own, with the book
 number when the collection gives one, and so does every tile on the shelves. The
