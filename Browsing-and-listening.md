@@ -41,10 +41,11 @@ it. Clicking it opens the whole series as one list, in reading order:
 
 A series comes from either of two places, and both look the same here:
 
-* a **series folder**, e.g. 
+* a **series folder**, e.g. `Fantasy / Brandon Sanderson / Mistborn / The Final Empire`
 * the **files themselves**, for books filed straight under their author — the
-  movement name, the grouping frame or a  frame, which is where audiobook
-  taggers put it. The movement index, where the files carry one, decides the order.
+  movement name (`MVNM`), the grouping frame (`TIT1`) or a `SERIES` text frame,
+  which is where audiobook taggers put it. The movement index, where the files
+  carry one, decides the order.
 
 Each card names the series next to the author, and the author view still heads
 each series it runs into. A series read from the tags never moves anything: see
