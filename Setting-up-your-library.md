@@ -54,8 +54,8 @@ since the answer to "what is in my collection" just changed.
 database. The bar at the bottom shows the folder being read and how many books
 have been found, and the button stays grey until the scan is done.
 
-With more than one library folder, the pulldown beside the button chooses:
-**All libraries**, or one of them by name. Scanning one folder only touches the
+With more than one library folder, the pulldown beside the button chooses what
+it will do: **Scan all libraries**, or **Scan** one of them by name. Scanning one folder only touches the
 books inside it — a book missing from that folder is dropped from the library,
 and the other folders are left exactly as they are. With a single library folder
 the pulldown stays out of the way.
