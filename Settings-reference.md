@@ -36,6 +36,21 @@ Where new audiobooks arrive. **Browse…** picks it, and *Use as import folder* 
 the browser sets it. Leave it empty if you never import; the **Import** entry in
 the left column then simply says there is nothing set.
 
+## Books against the disk
+
+**Check every book against the disk** opens every file of every book. That is
+the only way to find what a scan cannot see: a folder that has gone, a folder
+with no audio left in it, a truncated download, a zero-byte file, a share that
+answers but will not read.
+
+It asks before it starts, because on a large collection it takes minutes rather
+than seconds, and the bar at the bottom follows it book by book. You can keep
+listening while it runs; nothing else that changes the collection can start until
+it is done.
+
+What it finds goes to **Broken on disk** in the left column — see
+[[Moving and deleting]].
+
 ## Cover files
 
 Cover images are stored in `/data/covers` under the name of the image itself, so

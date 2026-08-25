@@ -21,7 +21,7 @@ external service beyond the metadata lookup you enable yourself.
 | listen, and keep your place | [[Browsing and listening]] |
 | fix missing titles, covers and years | [[Metadata and tags]] |
 | file newly downloaded books, and choose between two copies of one | [[Importing audiobooks]] |
-| reorganise or throw away | [[Moving and deleting]] |
+| reorganise, throw away, or find books whose files went bad | [[Moving and deleting]] |
 | let others use it without breaking it | [[Sharing with others]] |
 | tidy up cover files, or read what a field does | [[Settings reference]] |
 | work out why something is off | [[Troubleshooting]] |

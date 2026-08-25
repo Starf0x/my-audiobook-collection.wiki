@@ -56,6 +56,32 @@ months still clears its own trash.
 If a book's folder was deleted outside the app, the trash row says the files are
 gone and *Put back* is not offered.
 
+## Books the disk no longer backs up
+
+Settings → **Check every book against the disk** reads every file of every book
+and lists whatever is wrong under **Broken on disk**:
+
+![Broken on disk](images/broken.png)
+
+| Reason | What it means |
+| --- | --- |
+| The folder is gone | nothing at that path any more |
+| No audio files left in the folder | the folder is there, the audio is not |
+| Files that cannot be read | truncated, zero-byte or unreadable files, with a count |
+| Files have changed on disk | the files the library listed are gone and others are there; a scan picks those up |
+| The folder cannot be read | a permission or share problem, with what the disk said |
+
+Each book offers two ways out:
+
+* **Check again** re-reads that one book. Repair it — restore the folder, replace
+  the bad file — press this, and it drops off the list.
+* **Delete…** moves it to the trash, files and all, when the files are still
+  there. When they are not, the button reads **Forget it** instead and only the
+  library entry and the saved positions go: there is nothing left to move.
+
+The verdicts are kept in the database, so the list is still there after a
+restart, and a book that is deleted takes its verdict with it.
+
 ## Which list is which
 
 Three lists in the left column look similar and are not:
@@ -65,3 +91,4 @@ Three lists in the left column look similar and are not:
 | **Needs tags** | books whose files miss a required tag | nothing to expire — it is a view, not a store |
 | **Replaced** | older copies a replacing import set aside | never; you decide — see [[Importing audiobooks]] |
 | **Trash** | books you deleted | after 30 days |
+| **Broken on disk** | books whose files are missing or unreadable | never; a check refreshes it |

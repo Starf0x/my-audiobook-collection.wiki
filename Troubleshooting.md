@@ -106,6 +106,13 @@ pick a different one in the header dropdown.
 Change the host port in the container's settings; the WebUI link follows it. The
 port inside the container is 8523 unless `PORT` says otherwise.
 
+## A book will not play, or plays silence
+
+Run **Check every book against the disk** in Settings. It opens every file and
+lists what it cannot read under **Broken on disk**, with the number of files
+involved — a download that stopped halfway looks exactly like a good book to a
+scan. From that list you can re-check a book after repairing it, or delete it.
+
 ## The covers folder keeps growing
 
 Every time a book gets different artwork, the old image stays behind under its
