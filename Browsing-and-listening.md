@@ -51,7 +51,7 @@ A series comes from any of three places, and all of them look the same here:
   movement name (`MVNM`), the grouping frame (`TIT1`) or a `SERIES` text frame,
   which is where audiobook taggers put it. The movement index, where the files
   carry one, decides the order. A tag that names the *volume* instead of the
-  series —  — is read as book 5 of *The Dark Tower*, so it joins
+  series — `The Dark Tower V` — is read as book 5 of *The Dark Tower*, so it joins
   the other volumes rather than making a series of one.
 
 A series only shows up after a **scan**, since that is when the folders and the
