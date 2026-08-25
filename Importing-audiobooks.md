@@ -35,13 +35,18 @@ shows exactly where the book will land. *Find metadata* looks the book up before
 its folder name is settled, so you can take a proper title from Google Books.
 
 **Move into the library** does it: the folder is moved into
-`<genre>/<author>/[series]/<title>`, filed in the library straight away — no
-rescan of everything else — and the import list drops that line.
+`<genre>/<author>/[series]/<title>` and filed in the library straight away, with
+no rescan of anything. The page then opens the genre and author it landed under,
+so the book is in front of you; **Import** in the left column is one click away
+for the next one.
 
 The folder is **moved, not copied**, so the import folder empties as you work
 through it. When the import folder and the library sit on different mounts, the
 files are copied across and the source removed, with the bar at the bottom
 counting files. Characters a path cannot hold are stripped from the names.
+
+While an import runs, the *Import this* buttons are greyed out, so a slow copy
+cannot be started twice or asked about twice.
 
 ## When the book is already there
 

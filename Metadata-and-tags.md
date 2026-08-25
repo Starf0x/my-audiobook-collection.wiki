@@ -47,6 +47,17 @@ Each result offers:
   the database.
 * **Use + write into MP3s** — do that, and write the files as well.
 
+### When two people wrote it
+
+A result that credits more than one author offers the pair as a choice — both
+names together, or either one on its own, or the name the book is filed under:
+
+> Author: **Terry Pratchett, Neil Gaiman** ▾
+
+What you pick goes into the artist and album artist tags. The author *folder*
+keeps its name, because a book can only live in one of them; use *Move…* if it
+belongs somewhere else.
+
 ### The genre a result suggests
 
 Google answers with categories like `Fiction / Fantasy / Epic fantasy`. Each part

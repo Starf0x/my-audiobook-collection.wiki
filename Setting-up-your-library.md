@@ -50,9 +50,15 @@ since the answer to "what is in my collection" just changed.
 
 ## Scanning
 
-**Scan library** in the header reads every library folder and updates the
+**Scan library** in the header reads your library folders and updates the
 database. The bar at the bottom shows the folder being read and how many books
-have been found.
+have been found, and the button stays grey until the scan is done.
+
+With more than one library folder, the pulldown beside the button chooses:
+**All libraries**, or one of them by name. Scanning one folder only touches the
+books inside it — a book missing from that folder is dropped from the library,
+and the other folders are left exactly as they are. With a single library folder
+the pulldown stays out of the way.
 
 What a scan does:
 
@@ -68,8 +74,10 @@ Books you import, move or delete through the app are put in or taken out of the
 database immediately, so you do not have to rescan a 1,000-book share to see one
 new book.
 
-Scans are safe to repeat, and only one runs at a time — pressing the button
-again while one is running does nothing.
+Scans are safe to repeat, and only one job runs at a time: while a scan, an
+import or a tag write is going, the button that started it and everything else
+that would start work are greyed out. Playing a book and marking one listened stay
+available throughout.
 
 ## Genres
 
