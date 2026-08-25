@@ -32,6 +32,24 @@ A card carries the cover, the title, the author, the series it belongs to, and:
 Books of a series are grouped under a `SERIES ·` heading and sort by title;
 books without one come first.
 
+## Series
+
+A series appears under its genre in the left column, with the number of books in
+it. Clicking it opens the whole series as one list, in reading order:
+
+![A series under its genre](images/series.png)
+
+A series comes from either of two places, and both look the same here:
+
+* a **series folder**, e.g. 
+* the **files themselves**, for books filed straight under their author — the
+  movement name, the grouping frame or a  frame, which is where audiobook
+  taggers put it. The movement index, where the files carry one, decides the order.
+
+Each card names the series next to the author, and the author view still heads
+each series it runs into. A series read from the tags never moves anything: see
+[[How your folders are read]] for what the folders decide and what the tags do.
+
 ## Who is listening
 
 Everything personal — where you are in each book, and which books you have

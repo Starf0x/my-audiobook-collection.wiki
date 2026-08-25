@@ -62,7 +62,8 @@ of the count — `01/12`, or `001/120` for a book of a hundred-odd files. See
 
 | Shown as | Comes from |
 | --- | --- |
-| Genre, Author, Series | the folder names |
+| Genre, Author | the folder names |
+| Series | the series folder, or the movement name / grouping /  frame in the files when there is no series folder |
 | Book title | the folder name (an album tag repeats across a whole series, so the folder wins) |
 | Narrator, Year, Description | the tags in the first file, or what you typed, or Google Books |
 | Cover | the artwork embedded in the files, else `cover.jpg`, `folder.jpg` or `front.jpg` next to them, else the app icon |

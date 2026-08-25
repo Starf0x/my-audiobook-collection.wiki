@@ -79,6 +79,10 @@ import or a tag write is going, the button that started it and everything else
 that would start work are greyed out. Playing a book and marking one listened stay
 available throughout.
 
+Jobs that do overlap — a scan another browser started while this one reads the
+import folder — each get their own bar at the bottom, side by side, so no bar
+ever shows two jobs at once.
+
 ## Genres
 
 A genre is a folder, so making a genre means making a folder. **Settings →
