@@ -74,10 +74,11 @@ Books you import, move or delete through the app are put in or taken out of the
 database immediately, so you do not have to rescan a 1,000-book share to see one
 new book.
 
-Scans are safe to repeat, and only one job runs at a time: while a scan, an
-import or a tag write is going, the button that started it and everything else
-that would start work are greyed out. Playing a book and marking one listened stay
-available throughout.
+Scans are safe to repeat, and only one job runs at a time. Whichever button
+started the job greys out until it is done — the scan button, *Write into MP3s*
+on a book or in the *Needs tags* list, *Put back* in the trash — and so does
+everything else that would start work. Playing a book and marking one listened
+stay available throughout.
 
 Jobs that do overlap — a scan another browser started while this one reads the
 import folder — each get their own bar at the bottom, side by side, so no bar
