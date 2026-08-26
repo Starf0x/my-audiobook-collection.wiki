@@ -84,6 +84,9 @@ Everything by hand, when the lookup finds nothing useful:
 
 ![Editing metadata](images/edit-metadata.png)
 
+The line under the heading is the folder the book sits in on disk, which is handy
+when two books share a title or you want to find the files yourself.
+
 Note that **Series** is a folder, so filling it in files the book under
 `genre / author / series / book`, and emptying it moves the book back up a level.
 The folder keeps its own name either way.
