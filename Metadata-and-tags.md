@@ -93,6 +93,22 @@ The folder keeps its own name either way.
 
 **Save** stores it. **Save + write into MP3s** stores it and writes the files.
 
+## Books with no cover
+
+A book whose files carry no art, and no *cover.jpg* beside them, is not left as an
+empty rectangle. My Audiobook Collection draws a cover for it instead:
+
+![Covers drawn for books with no art](images/drawn-cover.png)
+
+The colours come from the title, so a book always looks the same and two books
+beside each other rarely look alike. The same cover stands in when real art has
+gone missing from disk, so a moved or deleted picture never shows up as a broken
+image.
+
+Nothing is written to disk for this, and it changes nothing about the book: it
+still appears under **Needs tags** until it has real art, and *Find metadata*
+will put a real cover in its place.
+
 ## What a tag write puts in the files
 
 *Write into MP3s* on a card, *Save + write into MP3s* in the edit dialog and
