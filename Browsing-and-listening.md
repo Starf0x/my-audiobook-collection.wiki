@@ -70,6 +70,25 @@ author view still heads each series it runs into.
 Only a series *folder* decides where files live: the other two are read and
 shown, never written to disk. See [[How your folders are read]].
 
+## Searching
+
+The box beside the name at the top of the page is on both pages, and it looks in
+everything a book is filed or described by — title, author, genre, series,
+narrator and description:
+
+![Searching for an author](images/search.png)
+
+Every word you type has to appear somewhere in the same book, which is what makes
+short searches work: `sanderson mist` finds the Mistborn books without you having
+to say which field holds what, `kramer` finds everything that narrator read, and
+a few words you half-remember from a description will usually find the book.
+
+Books whose **title** matches come first, then the ones found by **author**. The
+heading says what was searched for and how many books matched.
+
+To leave a search, empty the box or press Escape — whatever was on screen before
+comes back. Clicking a genre, an author or a series also lets go of it.
+
 ## Who is listening
 
 Everything personal — where you are in each book, and which books you have
