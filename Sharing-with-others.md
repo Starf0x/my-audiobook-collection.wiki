@@ -39,7 +39,8 @@ everyone enters the new password once.
 
 ## What a listener can still do
 
-* pick their name, and add a new one when their browser does not have one yet
+* type their name the first time on a browser, and pick it there afterwards —
+  they are never shown the names other people use
 * play anything, and keep their own position in every book
 * tick books as listened
 

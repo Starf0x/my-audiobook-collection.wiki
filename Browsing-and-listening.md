@@ -92,15 +92,21 @@ comes back. Clicking a genre, an author or a series also lets go of it.
 ## Who is listening
 
 Everything personal — where you are in each book, and which books you have
-finished — is kept per name. The name is picked once per browser and stored on
-the server, so the next visit, another browser or a phone can pick the same one
-from the dropdown in the header.
+finished — is kept per name. The first time a browser opens the app it asks for
+one, and you **type** it:
 
 ![Who is listening](images/who-is-listening.png)
 
-A browser that has no name yet, or remembers a name the server does not know, is
-asked. Everyone else just picks their name in the header; the shelves, the notes
-and the counts follow immediately.
+A browser is only ever offered the names it has used itself. Nobody who opens the
+address is shown a list of everyone in the house, and nobody can take over your
+place in a book with one click. Once you have typed your name that browser
+remembers it, offers it back on the next visit, and shows it in the dropdown in
+the header — where the shelves, the notes and the counts follow immediately.
+
+On a browser two people share, both names appear in the dropdown once both have
+typed theirs. On a new phone or a different browser, type the same name you use
+elsewhere and you pick up exactly where you were: the positions belong to the
+name, not to the device.
 
 ## The player
 
