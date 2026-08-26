@@ -18,6 +18,7 @@ external service beyond the metadata lookup you enable yourself.
 | get it running on your server | [[Installing on Unraid]] |
 | point it at your audiobooks | [[Setting up your library]] |
 | know how your folders are interpreted | [[How your folders are read]] |
+| find a book by anything you remember about it | [Browsing and listening](Browsing-and-listening#searching) |
 | listen, and keep your place | [[Browsing and listening]] |
 | fix missing titles, covers and years | [[Metadata and tags]] |
 | file newly downloaded books, and choose between two copies of one | [[Importing audiobooks]] |

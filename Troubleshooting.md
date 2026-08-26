@@ -89,7 +89,11 @@ tab's Advanced View.
 * Covers are cached for a week, so the first visit after an update is the slow
   one.
 * A scan running in the background competes with browsing on the same share.
-  Wait for the bar to finish.
+  Wait for the bar to finish. It reads several books at once, which is what makes
+  it three times faster on a share than it used to be, and also why it is the
+  busiest thing the app ever does to your disk.
+* Writing tags into the whole collection runs on threads of its own, so the pages
+  stay answerable while it works. If they do not, the share itself is the limit.
 
 ## Something is refused with "Only the admin can change things here"
 

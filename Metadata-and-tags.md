@@ -101,6 +101,11 @@ empty rectangle. My Audiobook Collection draws a cover for it instead:
 
 ![Covers drawn for books with no art](images/drawn-cover.png)
 
+On the shelves they sit beside real art without leaving a gap — here four of the
+seven books have no art of their own:
+
+![The shelves, with drawn covers beside real art](images/no-cover.png)
+
 The colours come from the title, so a book always looks the same and two books
 beside each other rarely look alike. The same cover stands in when real art has
 gone missing from disk, so a moved or deleted picture never shows up as a broken
