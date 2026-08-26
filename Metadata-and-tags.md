@@ -115,6 +115,18 @@ Nothing is written to disk for this, and it changes nothing about the book: it
 still appears under **Needs tags** until it has real art, and *Find metadata*
 will put a real cover in its place.
 
+## Writing two books at once
+
+*Write into MP3s* on one book does not stop you starting another. A book from one
+series and a book from another can be written at the same time, each with its own
+bar at the bottom naming the book it belongs to.
+
+What is held back while a write runs is anything that would move those files or
+read them half-written: a scan, an import, the disk check, the whole-collection
+run, and *Find metadata* and *Edit metadata*. Those buttons grey until the write
+is done. The same book twice is refused as well — that would be two writers on one
+file.
+
 ## What a tag write puts in the files
 
 *Write into MP3s* on a card, *Save + write into MP3s* in the edit dialog and
