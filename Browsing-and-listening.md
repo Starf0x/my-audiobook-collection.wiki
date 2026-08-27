@@ -91,15 +91,20 @@ comes back. Clicking a genre, an author or a series also lets go of it.
 
 ## Carrying on from the shelf
 
-Every book on **Continue listening** has its own play button under the track it is
-on, so the last thing you were listening to is one press away from the page you
-land on:
+Every book on **Continue listening** has its own button under the track it is on,
+and since these are the books you are in the middle of it reads **▶ Resume** — so
+the last thing you were listening to is one press away from the page you land on:
 
 ![The Continue listening shelf, one book playing](images/shelf.png)
 
 The button of the book that is playing reads **⏸ Pause**, and pressing it again
 **▶ Resume**. Pressing another book's takes the pause with it. Tapping the cover
 does the same as pressing its button.
+
+Reloading the page does not change what these say: a place kept is a place to
+carry on from, whether or not anything is loaded in the player. On a book card in
+the library the same button reads **▶ Play** only for a book you have never
+started.
 
 ## On a phone
 
