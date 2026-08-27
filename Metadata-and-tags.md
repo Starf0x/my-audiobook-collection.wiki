@@ -115,6 +115,19 @@ Nothing is written to disk for this, and it changes nothing about the book: it
 still appears under **Needs tags** until it has real art, and *Find metadata*
 will put a real cover in its place.
 
+## When a book will not leave the list
+
+A book counts as done when its **files** carry all of album, title, artist, album
+artist, genre, year, description, cover art and track number. Open **Needs tags**
+and read the row: it says what a write can add now and what is *not known yet*.
+
+Writing cannot invent what the app does not have. A book with no year, no
+description or no cover art anywhere keeps asking for those until *Find metadata*
+or *Edit metadata* fills them in; scanning and writing again will not change it.
+
+Cover art beside the audio counts — a `cover.jpg`, `folder.jpg` or `front.png` in
+the book's folder is written into the files like anything else.
+
 ## Tags you wrote with another program
 
 A scan reads every book's first file again, so tags written by another tagger are

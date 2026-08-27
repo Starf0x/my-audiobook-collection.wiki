@@ -61,10 +61,18 @@ is not enabled for that key, an IP restriction on the key, or a daily quota that
 is used up. A `503` is Google being busy; it is retried after 10, 20 and 30
 seconds before it gives up.
 
-## Needs tags still shows the same number after a scan
+## Needs tags still shows the same number
 
-* Fixed in 1.9.56: the count is reloaded when a scan finishes. Before that it kept
-  the number it had when the page was opened, and a reload was needed to see it.
+Work through these in order — the first two were bugs, fixed in the versions
+named, so start by checking which version you are running: it is at the
+right-hand end of the status line along the bottom of the page.
+
+* **Fixed in 1.9.64**: cover art beside the audio — a `cover.jpg` or `folder.jpg`
+  in the book's folder — was never written into the files, so a book with folder
+  art kept asking for a cover however often you wrote tags or scanned.
+* **Fixed in 1.9.56**: the count was reloaded only when the page was, so a finished
+  scan appeared to change nothing. A scan also takes the *values* of tags written
+  by another program now, not only the fact that they are there.
 * If the number is right but higher than you expect, open **Needs tags** and read a
   row: it says what a write can fix now and what is *not known yet*. A book with no
   year, description or cover art anywhere still needs those, and writing tags
