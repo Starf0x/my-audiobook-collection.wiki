@@ -89,6 +89,18 @@ heading says what was searched for and how many books matched.
 To leave a search, empty the box or press Escape — whatever was on screen before
 comes back. Clicking a genre, an author or a series also lets go of it.
 
+## Carrying on from the shelf
+
+Every book on **Continue listening** has its own play button under the track it is
+on, so the last thing you were listening to is one press away from the page you
+land on:
+
+![The Continue listening shelf, one book playing](images/shelf.png)
+
+The button of the book that is playing reads **⏸ Pause**, and pressing it again
+**▶ Resume**. Pressing another book's takes the pause with it. Tapping the cover
+does the same as pressing its button.
+
 ## On a phone
 
 The same app, one column at a time:
