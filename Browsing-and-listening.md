@@ -89,6 +89,24 @@ heading says what was searched for and how many books matched.
 To leave a search, empty the box or press Escape — whatever was on screen before
 comes back. Clicking a genre, an author or a series also lets go of it.
 
+## On a phone
+
+The same app, one column at a time:
+
+![The app on a phone, mid-book](images/phone.png)
+
+It opens on the shelves. The heading of each column carries the way back — *‹
+Genres*, *‹ Authors* — and the genre column has a *Books ›* step forward, so
+nothing is more than a tap away:
+
+![The genre column on a phone](images/phone-genres.png)
+
+Everything else follows the screen: the search sits across the width under the
+title, a card puts its buttons in a grid under the cover, dialogs become
+full-screen sheets, and the player keeps the cover, the title and the track on one
+line with the audio controls across the bottom. A tablet, and a phone on its side,
+still show all three columns.
+
 ## Who is listening
 
 Everything personal — where you are in each book, and which books you have
@@ -114,6 +132,10 @@ name, not to the device.
 
 Press **▶ Play** and the player appears at the bottom: cover, title, which track
 of how many, ordinary audio controls and a track list you can jump around in.
+
+That same button on the card is now **⏸ Pause**, ringed, because it is the one
+that stops the book it started. Press it again and it reads **▶ Resume**. Every
+other card still says *Play*; pressing one of those moves the pause to that book.
 
 * The position is saved every ten seconds while playing, on pause, and when the
   page closes.
