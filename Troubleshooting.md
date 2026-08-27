@@ -30,6 +30,26 @@ back.
 Then leave the file alone: change settings in Unraid's form, not by copying the
 template again. Only copy it in on a server that does not have the container yet.
 
+## A scan found fewer books than I have
+
+Scan the library and look at **Not counted** in the left column. It is there
+whenever the last scan walked past a folder, and it names every one, why, and where
+it is:
+
+![The folders a scan walked past](images/not-counted.png)
+
+| It says | What to do |
+| --- | --- |
+| a folder deeper than the layout reads | the audio is below `genre / author / series / book` — a boxed set inside a series folder, for instance. Move those book folders up a level |
+| files this app does not read | it lists the kinds it found. `.mp3 .m4a .m4b .ogg .flac .opus` are read; `.aax` and `.wma` are not — convert them |
+| nothing to read in it | an empty folder. Nothing to do, or delete it |
+| audio outside a book folder | loose files straight in a genre or author folder: give each book a folder of its own |
+| set aside by an import | a `Not Imported - ` or `Replaced - ` copy. Deliberate — delete it when you no longer want it |
+| the folder could not be read | a permission problem on the share, with the error the disk gave |
+
+Nothing in that list is deleted or changed by looking at it. The report is what the
+**last** scan found, so it is empty until you scan, and after a container restart.
+
 ## Nothing appears after a scan
 
 * Is a **library folder** set, and does it exist *inside the container*?
@@ -79,6 +99,12 @@ right-hand end of the status line along the bottom of the page.
   cannot invent them — *Find metadata* can.
 * A book counts as done only when its files carry **all** of album, title, artist,
   album artist, genre, year, description, cover and track number.
+
+## The page jumps away when I apply metadata from Needs tags
+
+Fixed in 1.10.0. Applying metadata to a book from a maintenance list used to leave
+the list and show the library instead — or the shelves, if a genre came with the
+metadata. The list now stays where it was.
 
 ## The tags did not change
 
