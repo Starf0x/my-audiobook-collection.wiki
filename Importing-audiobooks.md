@@ -9,6 +9,21 @@ left column.
 
 ![The import list](images/import.png)
 
+## The list and the folder
+
+The list of what is waiting is kept after the first read, so a large import folder
+is not walked every time you open the page. It keeps itself honest all the same:
+
+* a book whose folder has gone drops off the list as soon as the list is asked for
+  again — it could not be imported anyway;
+* while the **Import** panel is open the folder is looked at every few seconds, so
+  emptying it empties the list, and dropping a book in makes it appear, without
+  your pressing anything;
+* **Refresh** reads the folder from scratch whatever the list says.
+
+Before 1.10.8, emptying the import folder left every book on screen until the page
+was reloaded.
+
 ## What gets listed
 
 Every book folder in the import folder, however deep it sits: a folder holding
