@@ -115,6 +115,19 @@ Nothing is written to disk for this, and it changes nothing about the book: it
 still appears under **Needs tags** until it has real art, and *Find metadata*
 will put a real cover in its place.
 
+## Tags you wrote with another program
+
+A scan reads every book's first file again, so tags written by another tagger are
+picked up by **Scan library**. Not only *that* they are there — which is what
+**Needs tags** counts — but what they say: the narrator, the year, the description
+and the cover art come into the app with them. The counts in the left column
+follow the scan; you do not have to reload the page.
+
+Where a file says nothing, what the app knows is left alone, so a description you
+typed into *Edit metadata* survives a scan. Where the file does say something, the
+file wins — it is the collection, and writing tags puts the app's values into the
+files anyway.
+
 ## Writing two books at once
 
 *Write into MP3s* on one book does not stop you starting another. A book from one

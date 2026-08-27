@@ -61,6 +61,17 @@ is not enabled for that key, an IP restriction on the key, or a daily quota that
 is used up. A `503` is Google being busy; it is retried after 10, 20 and 30
 seconds before it gives up.
 
+## Needs tags still shows the same number after a scan
+
+* Fixed in 1.9.56: the count is reloaded when a scan finishes. Before that it kept
+  the number it had when the page was opened, and a reload was needed to see it.
+* If the number is right but higher than you expect, open **Needs tags** and read a
+  row: it says what a write can fix now and what is *not known yet*. A book with no
+  year, description or cover art anywhere still needs those, and writing tags
+  cannot invent them — *Find metadata* can.
+* A book counts as done only when its files carry **all** of album, title, artist,
+  album artist, genre, year, description, cover and track number.
+
 ## The tags did not change
 
 * Tag writing is **MP3 only**. An `.m4b` is read and played, never written.
