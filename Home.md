@@ -41,10 +41,14 @@ external service beyond the metadata lookup you enable yourself.
 
 There are two front doors, and which one you hand out matters:
 
-* **`/index.html`** — the page that can change things: scanning, importing,
-  tagging, moving, deleting.
-* **`/listen.html`** — browsing, playing and remembering positions, nothing
-  else. This is the one to share. It carries an **Admin** button for you.
+* **`/`** — the bare address: browsing, playing and remembering positions,
+  nothing else. This is the one to share. It carries an **Admin** button for you.
+* **`/admin`** — the page that can change things: scanning, importing, tagging,
+  moving, deleting.
+
+The old addresses, `/listen.html` and `/index.html`, still answer with a redirect,
+so a bookmark or a link you handed out keeps working. On either page, the name of
+the app in the header leads back to the shelves.
 
 Set an admin password and the first page is closed to everyone who has not
 unlocked it — not by hiding buttons, but by the server refusing the requests.

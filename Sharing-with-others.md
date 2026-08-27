@@ -5,8 +5,8 @@ trick.
 
 | Page | For | Can |
 | --- | --- | --- |
-| `listen.html` | everyone | browse, play, keep their own place, mark books listened |
-| `index.html` | you | all of that, plus scan, import, tag, move, delete, settings |
+| `http://your-server:8523/` | everyone | browse, play, keep their own place, mark books listened |
+| `/admin` | you | all of that, plus scan, import, tag, move, delete, settings |
 
 ![The listening page](images/listen-page.png)
 

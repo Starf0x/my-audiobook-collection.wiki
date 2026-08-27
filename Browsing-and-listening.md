@@ -163,12 +163,17 @@ other card still says *Play*; pressing one of those moves the pause to that book
 Nothing is downloaded to the browser in advance: the file is streamed with range
 requests, so skipping ahead in a two-hour file starts playing at once.
 
-## Marking a book listened
+## Marking a book listened, and unmarking it
 
 The **Listened** tick under the cover sets the green note and moves the book from
 *not listened* to *listened* in the status line. It is per person, like the
-position. Untick it and the note goes back to grey, or to red if there is a
-position saved.
+position.
+
+Unticking it clears the place kept in that book. The tick means "I have listened
+to this", so taking it off means the opposite: the note goes back to grey, the
+book leaves *Continue listening*, and next time it starts from the beginning.
+Nothing else about the book changes — but the place itself is gone, so unticking is
+not the way to undo a mis-click on a book you were half way through.
 
 ## The status line
 
