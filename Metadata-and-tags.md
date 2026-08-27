@@ -150,8 +150,13 @@ bar at the bottom naming the book it belongs to.
 What is held back while a write runs is anything that would move those files or
 read them half-written: a scan, an import, the disk check, the whole-collection
 run, and *Find metadata* and *Edit metadata*. Those buttons grey until the write
-is done. The same book twice is refused as well — that would be two writers on one
-file.
+is done.
+
+**The same book is never written twice at once**, whichever way you ask. The button
+that started it is dead while it runs; that book's metadata buttons are held back;
+and if you ask again from another tab, a phone, or a dialog you left open, the
+answer is a line saying the book is already being written — not an error, and not a
+second bar. Two writers on one file is worse than a wait.
 
 ## What a tag write puts in the files
 
