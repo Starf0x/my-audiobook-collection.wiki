@@ -31,7 +31,7 @@ form for you and makes updating one click afterwards.
 
 2. **Docker → Add Container**, and pick **My-Audiobook-Collection** under
    *User templates* in the dropdown at the top.
-3. Check the six settings it filled in:
+3. Check the settings it filled in:
 
 | Setting | Default | What it is |
 | --- | --- | --- |
@@ -39,6 +39,8 @@ form for you and makes updating one click afterwards.
 | Appdata | `/mnt/user/appdata/my-audiobook-collection` → `/data` | The database and the cover images. Keep this on fast storage. |
 | Audiobooks | `/mnt/user/Audiobooks` → `/audiobooks` | Your collection. Leave it **read/write** if you want to write tags, move or delete. |
 | Import folder | empty → `/import` | Where new audiobooks arrive. Leave it empty if you never import. |
+| User ID / Group ID | `99` / `100` | **Who the app writes as** — nobody:users, who own your shares. Leave them: without them it runs as root, and the folders it creates are ones you are refused permission to write in. |
+| File mode mask | `000` | The mode of what it creates. `000` is what an Unraid share normally is. |
 | Admin password | empty | Guards everything that changes the collection, and the only place it is set. See [[Sharing with others]]. |
 | Google Books API key | empty | For looking up missing metadata, and the only place it is set. See [[Metadata and tags]]. |
 

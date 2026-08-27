@@ -1,5 +1,35 @@
 # Troubleshooting
 
+## No permission to write in a folder the app made, or an import fails
+
+The container has to write as the user that owns your share. Set on the container:
+
+| Variable | Unraid |
+| --- | --- |
+| `PUID` | `99` (nobody) |
+| `PGID` | `100` (users) |
+| `UMASK` | `000` |
+
+The template has fields for all three from 1.10.16 onwards. Without them the app
+runs as **root**, and every folder it creates belongs to root with mode 755 — the
+app can write there and you cannot, which is why an import lands and then refuses
+you permission to copy anything into that folder or to move it.
+
+Folders already made as root have to be handed back once, on the server:
+
+```bash
+chown -R 99:100 /mnt/user/Audiobooks && chmod -R u+rwX,g+rwX /mnt/user/Audiobooks
+```
+
+Two other things changed in 1.10.16, in case you saw them:
+
+* **"the directory was not empty"** — a rename that a user share spread over
+  several disks refuses is now done as a copy instead, and a destination that
+  already holds something is refused by name rather than as a disk error code.
+* an import that copies **never removes the original** until every file has
+  arrived at the same size. If it cannot finish, it says how far it got and leaves
+  your copy alone.
+
 ## My authors are in the Genres column
 
 The library folder is one level too deep: you added a genre folder without
