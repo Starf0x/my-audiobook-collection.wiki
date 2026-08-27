@@ -2,6 +2,15 @@
 
 ## No permission to write in a folder the app made, or an import fails
 
+**Start here: Settings → Check folder permissions.** It says who the app is writing
+as and what each folder lets it do — it writes a file and deletes it again rather
+than reading the mode and guessing:
+
+![What each folder lets the app do](images/permissions.png)
+
+If the owner of your library reads `0:0`, the app is writing as root and that is the
+problem.
+
 The container has to write as the user that owns your share. Set on the container:
 
 | Variable | Unraid |
@@ -14,6 +23,14 @@ The template has fields for all three from 1.10.16 onwards. Without them the app
 runs as **root**, and every folder it creates belongs to root with mode 755 — the
 app can write there and you cannot, which is why an import lands and then refuses
 you permission to copy anything into that folder or to move it.
+
+**An existing container does not gain those fields when you update it.** Unraid
+keeps the configuration you saved, so the new variables are simply absent: add them
+by hand (Docker → the container → *Edit* → *Add another Path, Port, Variable* →
+Variable, `PUID` = `99`, then again for `PGID` = `100` and `UMASK` = `000`), or
+remove the container and add it again from the template. From 1.10.24 the app also
+falls back to whoever owns the appdata folder when nothing is set, which on Unraid
+is the same 99:100 — but the report above is how you check.
 
 Folders already made as root have to be handed back once, on the server:
 
