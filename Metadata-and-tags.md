@@ -125,15 +125,21 @@ empty rectangle. My Audiobook Collection draws a cover for it instead:
 
 ![Covers drawn for books with no art](images/drawn-cover.png)
 
-On the shelves they sit beside real art without leaving a gap — here four of the
-seven books have no art of their own:
+On the shelves they sit beside real art without leaving a gap — here only *SPQR*,
+on the right, has no art of its own:
 
-![The shelves, with drawn covers beside real art](images/no-cover.png)
+![The shelves, with a drawn cover beside real art](images/no-cover.png)
 
-The colours come from the title, so two books beside each other rarely look
-alike, and **the pair of colours turns over every night**: the shelf you open in
-the morning is not the one you left, while a book keeps the same cover all day.
-The set takes a year to come back round.
+The colours come from the title, so two books beside each other rarely look alike,
+and **the pair of colours turns over every night**: the shelf you open in the
+morning is not the one you left, while a book keeps the same cover all day. The
+same four books, today and the two days after:
+
+![The same drawn covers on three days running](images/cover-days.png)
+
+The step is 37° a day, which is enough to notice and takes a year to come back
+round. Real cover art never changes, and a browser is told it may keep a drawn
+cover only until midnight.
 
 The same cover stands in when real art has gone missing from disk, so a moved or
 deleted picture never shows up as a broken image.
