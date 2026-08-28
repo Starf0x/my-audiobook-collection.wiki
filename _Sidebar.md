@@ -9,5 +9,6 @@
 * [[Importing audiobooks]]
 * [[Moving and deleting]]
 * [[Sharing with others]]
+* [[Home Assistant]]
 * [[Settings reference]]
 * [[Troubleshooting]]

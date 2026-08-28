@@ -83,6 +83,33 @@ It runs on the server, so you can close the page while it works, and it can be
 stopped and carried on: the line above the button says where it stands, and
 **Stop** appears next to it while it runs.
 
+## Home Assistant
+
+**Open the Home Assistant page** leads to a page of its own, where the address of
+your Home Assistant and one long-lived access token from it are all the setting up
+there is: the app then writes its own sensors into Home Assistant and plays books on
+its media players. Nothing has to be configured on the Home Assistant side.
+See [[Home Assistant]].
+
+## What Google says about series
+
+Asks Google about the first books that have no series yet — 15, 30 or 40 of them —
+and reports what came back: the series it names, which of the places it came from
+(the title, the subtitle, Google's own series data, another edition, another
+record), the raw fields Google sent, and how many requests each book took. Use it
+when a book you know is in a series gets none offered. It spends one to three
+requests of your daily Google quota per book.
+
+## Folder permissions
+
+**Check folder permissions** reports, from inside the container, who the app writes
+as and what each folder actually lets it do — the data folder, every library, the
+import folder and one book folder, with the owner, the mode, and whether a file can
+really be created there. It writes a test file and removes it again rather than
+reading the mode and guessing. If it says the owner is `0:0`, the app is running as
+root and every folder it makes will be one you cannot write in yourself; see
+[[Troubleshooting]].
+
 ## Set on the container, not here
 
 | Variable | What it does |
@@ -91,6 +118,11 @@ stopped and carried on: the line above the button says where it stands, and
 | `ADMIN_PASSWORD` | the password that guards every change; changing it means changing it here and restarting |
 | `PORT` | the port inside the container, 8523 by default |
 | `DATA_DIR` | where the database and covers live, `/data` by default |
+| `PUID` / `PGID` | the user the app writes as — 99 and 100 on Unraid. Without them it writes as root, and the folders it creates are ones you cannot write in |
+| `UMASK` | the mode of what it creates; `000` is what an Unraid share normally is |
+| `GOOGLE_COUNTRY` | which country's Google catalogue answers, `US` by default. Series data belongs to a country's catalogue |
+| `HA_TOKEN` | only for the polling addresses under `/api/ha`: set it and they ask for it. The Home Assistant page needs no container setting |
+| `BASE_URL` | the address other machines reach the app on, behind a reverse proxy. The URLs handed to Home Assistant and to media players are built from it |
 
 ### Getting a Google Books key
 

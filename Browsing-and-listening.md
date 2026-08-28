@@ -98,8 +98,12 @@ the last thing you were listening to is one press away from the page you land on
 ![The Continue listening shelf, one book playing](images/shelf.png)
 
 The button of the book that is playing reads **⏸ Pause**, and pressing it again
-**▶ Resume**. Pressing another book's takes the pause with it. Tapping the cover
-does the same as pressing its button.
+**▶ Resume**. Pressing another book's takes the pause with it.
+
+**The cover is a play button too.** Click the picture of a book to start it, click
+it again to pause, and the picture says which of those a click will do — **⏸**
+while it is playing, **▶** otherwise. That works on a book card, on a shelf tile,
+and on the cover in the player at the bottom of the window.
 
 Reloading the page does not change what these say: a place kept is a place to
 carry on from, whether or not anything is loaded in the player. On a book card in

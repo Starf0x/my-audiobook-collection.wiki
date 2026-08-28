@@ -47,6 +47,30 @@ Each result offers:
   the database.
 * **Use + write into MP3s** — do that, and write the files as well.
 
+### The series it belongs to
+
+A result may offer the series as well, ticked, with the volume number beside it:
+
+> ☑ Series: **Merry Gentry, book 1**
+
+Accepting it names the series in the book and in its tags. It does **not** move the
+book — a series is a folder, and moving between folders is *Edit metadata* — so the
+book joins the series in the left column without anything on disk changing.
+
+Google keeps series data per *record*, not per book, and often not at all. Where it
+has none, the app looks in the title's brackets and the subtitle, at the other
+editions in the same answer, at the ebook editions, and finally through all the
+records Google keeps of that book. When every one of those is silent it says so
+instead of leaving you guessing:
+
+> No series: Google keeps no series data for this edition — nothing in its title or
+> subtitle either. Neither have its ebook editions, nor any of the other records
+> Google keeps of it — type the series into Edit metadata and it stays.
+
+**Settings → What Google says about series** asks about a stretch of books that have
+no series yet and reports, per book, what Google answered, where the series came
+from, and what it cost in requests. It is the way to see why one book gets nothing.
+
 ### When two people wrote it
 
 A result that credits more than one author offers the pair as a choice — both
@@ -106,10 +130,13 @@ seven books have no art of their own:
 
 ![The shelves, with drawn covers beside real art](images/no-cover.png)
 
-The colours come from the title, so a book always looks the same and two books
-beside each other rarely look alike. The same cover stands in when real art has
-gone missing from disk, so a moved or deleted picture never shows up as a broken
-image.
+The colours come from the title, so two books beside each other rarely look
+alike, and **the pair of colours turns over every night**: the shelf you open in
+the morning is not the one you left, while a book keeps the same cover all day.
+The set takes a year to come back round.
+
+The same cover stands in when real art has gone missing from disk, so a moved or
+deleted picture never shows up as a broken image.
 
 Nothing is written to disk for this, and it changes nothing about the book: it
 still appears under **Needs tags** until it has real art, and *Find metadata*
