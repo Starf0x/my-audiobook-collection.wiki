@@ -6,8 +6,8 @@ it the address of your HA and one long-lived access token made in HA, and it wri
 its own sensors into Home Assistant and plays books on Home Assistant's media
 players.
 
-It has a page of its own — **Settings → Open the Home Assistant page**, or go
-straight to `http://your-server:8523/ha`.
+It has a page of its own — **Settings ▾ → Home Assistant**, or go straight to
+`http://your-server:8523/ha`.
 
 ![The Home Assistant page](images/home-assistant.png)
 

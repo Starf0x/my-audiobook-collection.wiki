@@ -56,7 +56,7 @@ shown back to you as plain text.
    exists. That name is what playback positions are kept under, and it is stored
    on the server, so the next visit — and any other browser or phone in the
    house — can pick it from the list.
-2. **Settings** → under *Library folders*, press **Browse…**, walk to
+2. **Settings ▾ → Library and maintenance** → under *Library folders*, press **Browse…**, walk to
    `/audiobooks`, press **Use as library**, then **Save**.
    Note that you are browsing the *container's* view of the disk: `/audiobooks`,
    not `/mnt/user/Audiobooks`.

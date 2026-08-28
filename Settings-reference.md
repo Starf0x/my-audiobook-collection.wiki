@@ -1,5 +1,12 @@
 # Settings reference
 
+The **Settings** button in the header is a pulldown over the two kinds of settings:
+
+![The Settings pulldown](images/settings-menu.png)
+
+* **Library and maintenance** opens the dialog this page describes.
+* **Home Assistant** opens a page of its own — see [[Home Assistant]].
+
 Everything in one dialog, on the admin page.
 
 ![Settings](images/settings.png)
@@ -85,7 +92,7 @@ stopped and carried on: the line above the button says where it stands, and
 
 ## Home Assistant
 
-**Open the Home Assistant page** leads to a page of its own, where the address of
+**Settings ▾ → Home Assistant** leads to a page of its own, where the address of
 your Home Assistant and one long-lived access token from it are all the setting up
 there is: the app then writes its own sensors into Home Assistant and plays books on
 its media players. Nothing has to be configured on the Home Assistant side.

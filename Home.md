@@ -34,7 +34,8 @@ external service beyond the metadata lookup you enable yourself.
    for its database at `/data`.
 2. Open `http://your-server:8523`. It asks who is listening — that name is how
    your playback positions are kept apart from everyone else's.
-3. **Settings** → add `/audiobooks` as a library folder → **Save**.
+3. **Settings ▾ → Library and maintenance** → add `/audiobooks` as a library
+   folder → **Save**.
 4. **Scan library**. The bar at the bottom counts the books as it finds them.
 5. Pick a genre on the left, an author next to it, and press **▶ Play**.
 
