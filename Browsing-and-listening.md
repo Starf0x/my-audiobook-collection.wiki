@@ -97,6 +97,16 @@ the last thing you were listening to is one press away from the page you land on
 
 ![The Continue listening shelf, one book playing](images/shelf.png)
 
+The player across the bottom is the app's own, not the browser's: **▶/⏸**, the time,
+a yellow line showing how far into the track you are — drag it to move — the length,
+mute, the volume, **⤓** and the track list.
+
+**⤓ downloads the whole book**: every file it is made of, in one archive named after
+the book. Not the single track that happens to be playing, which is what a browser's
+own download button would have given you. The archive is not compressed — an MP3
+already is — so the browser knows the size up front and can show how far along the
+download is.
+
 The button of the book that is playing reads **⏸ Pause**, and pressing it again
 **▶ Resume**. Pressing another book's takes the pause with it.
 
