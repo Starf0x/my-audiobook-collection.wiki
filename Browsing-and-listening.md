@@ -115,6 +115,24 @@ it again to pause, and the picture says which of those a click will do — **⏸
 while it is playing, **▶** otherwise. That works on a book card, on a shelf tile,
 and on the cover in the player at the bottom of the window.
 
+## The right button on a cover
+
+Right-click any cover — on a card, on a shelf tile, or the one in the player — and
+a menu opens on it. On a phone, where there is no right button, hold the cover for
+half a second:
+
+![The menu a cover opens](images/cover-menu.png)
+
+| Item | What it does |
+| --- | --- |
+| ↺ **Start again from the beginning** | throws away the place kept in the book and plays it from the first track. Like unticking *Listened*, the old place is gone |
+| ☑ **Mark as listened** | the same tick as the one under the cover, from wherever you are — including the player, where no card is in front of you. For a book already ticked it reads *Mark as not listened* |
+| ⤓ **Download the whole book** | the same archive as the **⤓** in the player |
+| ✎ **Edit metadata…** | the edit dialog on that book, without going by way of *Needs tags*. Admin page only |
+| 🔍 **Look up metadata…** | the Google Books lookup for that book. Admin page only |
+
+A click anywhere else, Escape, or scrolling closes it.
+
 Reloading the page does not change what these say: a place kept is a place to
 carry on from, whether or not anything is loaded in the player. On a book card in
 the library the same button reads **▶ Play** only for a book you have never

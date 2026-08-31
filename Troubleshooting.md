@@ -87,15 +87,40 @@ it is:
 
 | It says | What to do |
 | --- | --- |
-| a folder deeper than the layout reads | the audio is below `genre / author / series / book` — a boxed set inside a series folder, for instance. Move those book folders up a level |
+| a folder deeper than the layout reads | the audio is below `genre / author / series / book` — a boxed set inside a series folder, for instance. Press **File this book…** on the row, or move those book folders up a level yourself |
 | files this app does not read | it lists the kinds it found. `.mp3 .m4a .m4b .ogg .flac .opus` are read; `.aax` and `.wma` are not — convert them |
 | nothing to read in it | an empty folder. Nothing to do, or delete it |
-| audio outside a book folder | loose files straight in a genre or author folder: give each book a folder of its own |
-| set aside by an import | a `Not Imported - ` or `Replaced - ` copy. Deliberate — delete it when you no longer want it |
+| audio outside a book folder | loose files straight in a genre or author folder. Press **File this book…** to give them a folder of their own |
+| set aside by an import | a `Not Imported - ` or `Replaced - ` copy. Deliberate — delete it when you no longer want it, or press **File this book…** to keep it after all |
 | the folder could not be read | a permission problem on the share, with the error the disk gave |
 
 Nothing in that list is deleted or changed by looking at it. The report is what the
 **last** scan found, so it is empty until you scan, and after a container restart.
+
+### Putting one right without leaving the page
+
+The three reasons that are a filing problem — a folder too deep, audio outside a
+book folder, and a copy set aside by an import — carry a **File this book…** button:
+
+![Saying what book a walked-past folder is](images/file-book.png)
+
+The genre, author, series and title are already filled in from the folders it sits
+in and, for anything they did not say, from the tags of its first file. Correct
+whatever is wrong and press **File it**:
+
+* the audio moves into `genre / author / series / title`,
+* the book joins the library at once — no scan needed,
+* and unless you untick it, those same words are written into the files, so the
+  next scan reads the same thing and the book stays where you put it.
+
+Files spread over more than one sub-folder are put together in order with the
+sub-folder's name in front of each, so a boxed set keeps its discs apart. A book
+that is already in the right place and only sits one folder too deep is flattened
+where it is.
+
+It refuses, and moves nothing, if the folder has gone in the meantime, has no audio
+in it, or if there is already a book where you are sending it. The genre is a
+dropdown of the genre folders you have, so a typo cannot invent a genre.
 
 ## Nothing appears after a scan
 
