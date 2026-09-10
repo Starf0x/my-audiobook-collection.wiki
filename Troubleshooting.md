@@ -153,6 +153,54 @@ is not enabled for that key, an IP restriction on the key, or a daily quota that
 is used up. A `503` is Google being busy; it is retried after 10, 20 and 30
 seconds before it gives up.
 
+## The lookup cannot reach Google
+
+The dialog names the failure, because each one is put right in a different place:
+
+* **cannot look up www.googleapis.com (ENOTFOUND / EAI_AGAIN)** — the container has
+  no working resolver. On Unraid a container on a custom network (br0) needs a DNS
+  server of its own; on bridge it inherits the host's. See the Tailscale case below,
+  which is the commonest reason for this one.
+* **no answer within fifteen seconds** — the name resolved and nothing answered:
+  outbound HTTPS is being dropped somewhere between the container and the internet.
+* **refused or dropped** (ECONNREFUSED, ENETUNREACH…) — something is blocking
+  outbound HTTPS.
+* **the secure connection could not be made** (CERT_…) — a proxy or filter is
+  intercepting HTTPS and its certificate is not trusted inside the container.
+
+To see it from the server rather than the page:
+
+    docker exec my-audiobook-collection node -e "fetch('https://www.googleapis.com/books/v1/volumes?q=test').then(r=>console.log('HTTP',r.status)).catch(e=>console.log(e.cause?.code||e.message))"
+
+A code means the network; `HTTP 200` or `HTTP 400` means the connection is fine and
+a 400 is about the key.
+
+## Tailscale in the container breaks its DNS
+
+Unraid can add Tailscale to a container itself — Docker → the container → **Edit** →
+the Tailscale section. That sidecar runs **userspace networking**: it has no TUN
+device. When the container is also told to accept Tailscale's DNS, it is given
+`nameserver 100.100.100.100` in its own `/etc/resolv.conf`, and that address only
+answers through a real Tailscale interface. Nothing in the container can reach it,
+so every name fails with `ENOTFOUND` — while the server it runs on is online and
+everything else on the network resolves perfectly.
+
+Set **Use Tailscale DNS: No** (`TS_ACCEPT_DNS=false`) in that same Tailscale
+section. The container goes back to the resolver Docker gives it, and its Tailscale
+address goes on working.
+
+The tailnet's own **Override DNS servers** switch, in the Tailscale admin console,
+is not part of this. It decides what your Tailscale clients resolve with; it cannot
+make `100.100.100.100` reachable inside a container that has no TUN device. Turning
+it off changes nothing here.
+
+To confirm which case you are in:
+
+    docker exec my-audiobook-collection cat /etc/resolv.conf
+
+`100.100.100.100` is this problem. Any other address, and the resolver is not what
+is wrong.
+
 ## Needs tags still shows the same number
 
 Work through these in order — the first two were bugs, fixed in the versions
