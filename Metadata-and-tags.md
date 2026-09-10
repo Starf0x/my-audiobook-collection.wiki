@@ -137,6 +137,11 @@ the series name. Leave it empty when there is no number. This is where a number 
 lookup got wrong is corrected, and the only place to give one to a series that came
 from your folders rather than from Google.
 
+Beside every field is a **⧉** button that copies what is in it to the clipboard —
+a title to paste into a shop or a search, a description to paste into something
+else. It works whether you reach the app over https or over plain `http://…`, and
+the field itself is left exactly as it was.
+
 **Save** stores it. **Save + write into MP3s** stores it and writes the files.
 
 ## Books with no cover
