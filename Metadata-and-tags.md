@@ -51,9 +51,11 @@ updates after every write.
 Each result offers:
 
 * **Use metadata** — open *Edit metadata* with this result already in the fields:
-  title, author, series, narrator, year and description, and the cover and volume
-  number carried along behind them. Read it, change what is wrong, and save it
-  there. Nothing is written until you do.
+  title, author, series, the number in that series, narrator, year and description,
+  with the cover carried along behind them. Read it, change what is wrong, and save
+  it there. Nothing is written until you do. Where the result says nothing, the book
+  keeps what it has — Google names a volume number for very few books, so that field
+  usually stays as it was.
 * **Use + write into MP3s** — take the result as it stands and write the files as
   well, without the dialog.
 
