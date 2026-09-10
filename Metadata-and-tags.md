@@ -43,9 +43,12 @@ updates after every write.
 
 Each result offers:
 
-* **Use metadata** — take the title, year, description, narrator and cover into
-  the database.
-* **Use + write into MP3s** — do that, and write the files as well.
+* **Use metadata** — open *Edit metadata* with this result already in the fields:
+  title, author, series, narrator, year and description, and the cover and volume
+  number carried along behind them. Read it, change what is wrong, and save it
+  there. Nothing is written until you do.
+* **Use + write into MP3s** — take the result as it stands and write the files as
+  well, without the dialog.
 
 ### The series it belongs to
 
@@ -53,9 +56,14 @@ A result may offer the series as well, ticked, with the volume number beside it:
 
 > ☑ Series: **Merry Gentry, book 1**
 
-Accepting it names the series in the book and in its tags. It does **not** move the
-book — a series is a folder, and moving between folders is *Edit metadata* — so the
-book joins the series in the left column without anything on disk changing.
+With *Use metadata*, that series lands in the **Series** field of *Edit metadata* —
+which is a folder level, so saving there files the book under it. Untick it, or take
+a result that has none, and the field opens with the series the book is already
+filed under: saving then leaves it exactly where it is.
+
+With *Use + write into MP3s* the series is named in the book and in its tags and the
+book is **not** moved, so it joins the series in the left column without anything on
+disk changing.
 
 Google keeps series data per *record*, not per book, and often not at all. Where it
 has none, the app looks in the title's brackets and the subtitle, at the other
