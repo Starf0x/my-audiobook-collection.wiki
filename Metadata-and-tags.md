@@ -18,6 +18,13 @@ Nine tags are treated as required: **album, title, artist, album artist, genre,
 year, description, cover, track no**. (Narrator is read and shown, but a book
 without one is not counted as untagged.)
 
+The narrator is read from the **composer** tag only. An audiobook's *artist* is its
+author, so a file with no composer tag simply has no narrator — the field stays
+empty until you type one in *Edit metadata*. Up to version 2.2.24 the author's name
+was used instead, which is why some books showed their author as their narrator;
+2.2.32 clears those on startup, except where the files themselves name the author as
+the narrator, since some authors read their own books.
+
 ## Needs tags
 
 The **Needs tags** entry in the left column lists every book missing one of
@@ -123,6 +130,12 @@ find the files yourself.
 Note that **Series** is a folder, so filling it in files the book under
 `genre / author / series / book`, and emptying it moves the book back up a level.
 The folder keeps its own name either way.
+
+**Book number in the series**, under it, is the number a card shows as *book 3*. It
+is what orders the books of a series on the shelf, and it goes into the tags with
+the series name. Leave it empty when there is no number. This is where a number a
+lookup got wrong is corrected, and the only place to give one to a series that came
+from your folders rather than from Google.
 
 **Save** stores it. **Save + write into MP3s** stores it and writes the files.
 
