@@ -43,8 +43,14 @@ updates after every write.
 
 ## Find metadata
 
-*Find metadata* on a card searches Google Books for the book's title and author
-(you can type your own search instead) and shows what came back.
+*Find metadata* on a card opens the dialog with a search already in the box — the
+title and author as your folders name them — and waits there. Read it, change it if
+it is not what you would type, and press **Search** (or Enter). Then it shows what
+Google Books came back with.
+
+That pause is on purpose: a folder name is often nearly right and rarely exactly
+right, and a search you correct first saves you looking at five results for the
+wrong book.
 
 ![A metadata lookup](images/find-metadata.png)
 
