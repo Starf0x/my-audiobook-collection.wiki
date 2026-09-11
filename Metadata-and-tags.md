@@ -218,9 +218,9 @@ folder inside the same library folder and listed under **Converted**, with their
 size and the date. Check the result, then delete them there — one book, or all of
 them at once.
 
-This needs **ffmpeg** and **ffprobe**, which you upload once in
-Settings → *Conversion tools*; see [[Settings reference]]. Until they are there,
-converting is switched off and says so.
+This uses **ffmpeg** and **ffprobe**, which are part of the container from
+version 2.3.0 — nothing to install or set up. A container older than that says so
+when you try: update it to the newest build.
 
 ## Tags you wrote with another program
 
