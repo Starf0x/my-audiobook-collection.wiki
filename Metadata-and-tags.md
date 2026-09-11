@@ -38,6 +38,12 @@ those, and splits the reason:
 * **needs a lookup first** — My Audiobook Collection does not have it either. *Find metadata*
   from the same row, or type it in with *Edit metadata*.
 
+It browses like the genres do: the authors of the books that need tags stand in
+the column beside it, each with how many, and picking one leaves that author's
+books in the pane. *Write into N book(s)* then counts what is on screen, so a big
+collection can be worked through one author at a time — and after every write the
+list comes back to the author you were on.
+
 The count next to *Needs tags* is the number of books in that state, and it
 updates after every write.
 
