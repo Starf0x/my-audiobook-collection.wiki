@@ -201,6 +201,27 @@ or *Edit metadata* fills them in; scanning and writing again will not change it.
 Cover art beside the audio counts — a `cover.jpg`, `folder.jpg` or `front.png` in
 the book's folder is written into the files like anything else.
 
+## Converting .m4b and .ogg to MP3
+
+Tags can only be written into MP3s, so a book in another format never leaves
+*Needs tags* however often you write. **Needs converting** in the left column
+lists every one of them, and *⤳ Convert to MP3…* on a cover does a single book.
+
+A **chapter becomes a track**. An `.m4b` of thirty chapters becomes thirty MP3s,
+`01 - <chapter>.mp3` and so on in order, each with its chapter name as its title —
+so the player lists the chapters and you can jump between them, which is what
+chapters are for here. A file with no chapters becomes one MP3. Artwork the file
+carried is written beside the audio as `cover.jpg`, so nothing is lost.
+
+Nothing is deleted. The files a book came from are moved into a `.converted`
+folder inside the same library folder and listed under **Converted**, with their
+size and the date. Check the result, then delete them there — one book, or all of
+them at once.
+
+This needs **ffmpeg** and **ffprobe**, which you upload once in
+Settings → *Conversion tools*; see [[Settings reference]]. Until they are there,
+converting is switched off and says so.
+
 ## Tags you wrote with another program
 
 A scan reads every book's first file again, so tags written by another tagger are

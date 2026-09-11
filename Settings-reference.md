@@ -117,6 +117,23 @@ reading the mode and guessing. If it says the owner is `0:0`, the app is running
 root and every folder it makes will be one you cannot write in yourself; see
 [[Troubleshooting]].
 
+## Conversion tools
+
+Converting `.m4b` or `.ogg` books to MP3 needs **ffmpeg** and **ffprobe**, and they
+are not in the container: the image stays small and nothing is downloaded on its
+own. Upload them here — pick the file, say which of the two it is, press *Upload* —
+and they are kept beside the database in `/data/bin`, so they survive an update of
+the container.
+
+Use **static Linux builds** for the architecture your server runs on (`x86_64` on
+most Unraid machines). Each one says its version back under its name once it is
+there, which is also the proof that it runs. If it says instead that it will not
+run here, it is almost always a build for another architecture — or an appdata
+share mounted `noexec`.
+
+Until both are uploaded, converting is switched off and says where to look.
+See [[Metadata and tags]] for what converting does.
+
 ## Set on the container, not here
 
 | Variable | What it does |
