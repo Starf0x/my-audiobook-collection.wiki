@@ -192,6 +192,23 @@ other card still says *Play*; pressing one of those moves the pause to that book
 * Coming back to a book — from the shelves, the card, or another device
   altogether — resumes at the saved second of the saved track.
 
+### It keeps playing when you change page
+
+The listening page, the admin page and the Home Assistant page are three separate
+pages, and moving between them used to stop the book. It does not any more: the
+player follows you, with the same book at the same second, still playing. That is
+why the Home Assistant page has a player at the foot of it too.
+
+A book you **paused** stays paused. It comes back loaded, at the place you left
+it, waiting for ▶ — changing page is not a reason to start a book.
+
+One part of this is the browser's to decide rather than the app's: a page may only
+start making a sound when a **click** brought you to it. Every way the app moves
+between its own pages is a click, so it works. Arrive another way — by typing the
+address, or refreshing — and the browser may refuse; then the player is there with
+the book loaded and a line asking you to press ▶, rather than silently doing
+nothing.
+
 Nothing is downloaded to the browser in advance: the file is streamed with range
 requests, so skipping ahead in a two-hour file starts playing at once.
 

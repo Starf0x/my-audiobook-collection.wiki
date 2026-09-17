@@ -1,8 +1,15 @@
 # Metadata and tags
 
-Two different things can be true of a book: the app *shows* a year, and the
-files *carry* one. My Audiobook Collection keeps them apart, because the tags in
-the files are what every other player will read.
+Writing the metadata **into the files** is what this app is for. A database of
+titles and covers is easy and worth little: the moment you open those books in
+anything else — a phone, a car, another player — it is the tags inside the files
+that decide what you see. So this app treats those tags as the real collection
+and its own database as a draft of them.
+
+Which is why two different things can be true of a book: the app *shows* a year,
+and the files *carry* one. My Audiobook Collection keeps them apart, tells you
+which is which on every card, and gives you one button to make the second match
+the first.
 
 ## What the files carry
 
@@ -201,26 +208,15 @@ or *Edit metadata* fills them in; scanning and writing again will not change it.
 Cover art beside the audio counts — a `cover.jpg`, `folder.jpg` or `front.png` in
 the book's folder is written into the files like anything else.
 
-## Converting .m4b and .ogg to MP3
+## A book that is not an MP3
 
 Tags can only be written into MP3s, so a book in another format never leaves
-*Needs tags* however often you write. **Needs converting** in the left column
-lists every one of them, and *⤳ Convert to MP3…* on a cover does a single book.
+*Needs tags* however often you write. That is not the end of it: **Needs
+converting** in the left column lists every one of those books, and converting
+turns one into a properly tagged MP3 book — a chapter to a track — keeping what
+it came from.
 
-A **chapter becomes a track**. An `.m4b` of thirty chapters becomes thirty MP3s,
-`01 - <chapter>.mp3` and so on in order, each with its chapter name as its title —
-so the player lists the chapters and you can jump between them, which is what
-chapters are for here. A file with no chapters becomes one MP3. Artwork the file
-carried is written beside the audio as `cover.jpg`, so nothing is lost.
-
-Nothing is deleted. The files a book came from are moved into a `.converted`
-folder inside the same library folder and listed under **Converted**, with their
-size and the date. Check the result, then delete them there — one book, or all of
-them at once.
-
-This uses **ffmpeg** and **ffprobe**, which are part of the container from
-version 2.3.0 — nothing to install or set up. A container older than that says so
-when you try: update it to the newest build.
+It has a chapter of its own: [[Converting to MP3]].
 
 ## Tags you wrote with another program
 

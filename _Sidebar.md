@@ -6,6 +6,7 @@
 * [[How your folders are read]]
 * [[Browsing and listening]]
 * [[Metadata and tags]]
+* [[Converting to MP3]]
 * [[Importing audiobooks]]
 * [[Moving and deleting]]
 * [[Sharing with others]]
