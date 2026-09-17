@@ -37,6 +37,7 @@ external service beyond the metadata lookup you enable yourself.
 | know how your folders are interpreted | [[How your folders are read]] |
 | find a book by anything you remember about it | [Browsing and listening](Browsing-and-listening#searching) |
 | listen, and keep your place | [[Browsing and listening]] |
+| see which volume of a series you are missing | [Browsing and listening](Browsing-and-listening#which-volumes-you-are-missing) |
 | fix missing titles, covers and years, and write them into the files | [[Metadata and tags]] |
 | get a book out of *Needs tags* that is not an MP3 | [[Converting to MP3]] |
 | file newly downloaded books, and choose between two copies of one | [[Importing audiobooks]] |

@@ -70,6 +70,50 @@ author view still heads each series it runs into.
 Only a series *folder* decides where files live: the other two are read and
 shown, never written to disk. See [[How your folders are read]].
 
+### Which volumes you are missing
+
+Under the name of a series — where the `SERIES ·` heading is, on both pages —
+is a line saying what the collection has of it:
+
+> **Missing: book 3.**
+
+in red where a volume number has no book on it, or, quietly, *Book 1 to 5 are all
+here* where nothing between them is absent. You see it in two places, and they
+are the same line:
+
+* **opening a series** from the left column, above the first card;
+* **browsing an author**, above each series their books run into — so an author
+  whose shelves hold four series tells you about all four in one screen.
+
+It reads the **volume numbers**, which is what decides how far it can be trusted:
+
+* **It never says a series is finished.** A shelf holding books 1 to 5 says
+  exactly that. Whether a book 6 was ever written is not something a library of
+  your own files can know, and the Google Books API will not answer it either: it
+  says whether a *series* is complete, never which volumes belong to it. So the
+  line states the run it can see and stops there. Nothing is asked of Google for
+  this — no requests, no key, no waiting.
+* **Books with no number are counted, and said.** *Missing: book 2. 1 book(s)
+  here carry no volume number, so what is missing may be among them.* The
+  unnumbered book may well be the gap itself, so the line says so rather than
+  accusing you of a hole you have already filled. Give it its number in *Edit
+  metadata* — the **Series no.** field — and the line settles.
+* **A series nobody has numbered says so** — *No volume numbers here, so nothing
+  can be said about what is missing* — instead of a blank you would have to
+  interpret. A lookup that finds the series usually brings the number with it;
+  see [[Metadata and tags]].
+* **It counts the whole series, not what is on screen.** Browsing by author shows
+  one author's share of a series they share with another writer. The volume the
+  other one wrote still counts as one you have, so a shared series reads as whole
+  from either page.
+
+A book's number comes from its **tags**, from a **volume in its folder name**
+(`The Dark Tower III`), from a **lookup** you accepted, or from the **Series no.**
+field you typed it into. A series *folder* on its own gives no numbers — it says
+which books belong together, not in which order — so a folder series whose files
+carry no volume tags is exactly the case that gets the "no volume numbers" line
+until you fill some in.
+
 ## Searching
 
 The box beside the name at the top of the page is on both pages, and it looks in
