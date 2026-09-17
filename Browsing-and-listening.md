@@ -236,6 +236,23 @@ other card still says *Play*; pressing one of those moves the pause to that book
 * Coming back to a book — from the shelves, the card, or another device
   altogether — resumes at the saved second of the saved track.
 
+### And it goes away again
+
+The bar is there while you are listening and not otherwise, so a page you have
+only just opened has none at all.
+
+* **A book that runs out takes the bar with it.** The last track ends, the book
+  ticks itself as *Listened*, and there is nothing left to carry on with. Its
+  card then offers **▶ Play again** — not *Resume*, which would mean the last few
+  seconds of a book you have finished.
+* **✕ at the end of the bar puts it away** whenever you want the bottom of the
+  screen back. Your place is written down first: the book stays on *Continue
+  listening* and picks up where you left it, exactly as if you had simply walked
+  away. It stays away when you move between the app's pages, too.
+* **Pausing does not hide it.** A book stopped for a moment is still the book you
+  are listening to, and the bar is the way back into it. Press **▶** to carry on,
+  or **✕** if you are done with it for now.
+
 ### It keeps playing when you change page
 
 The listening page, the admin page and the Home Assistant page are three separate
