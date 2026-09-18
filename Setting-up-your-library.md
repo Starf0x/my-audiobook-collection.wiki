@@ -84,6 +84,11 @@ Jobs that do overlap — a scan another browser started while this one reads the
 import folder — each get their own bar at the bottom, side by side, so no bar
 ever shows two jobs at once.
 
+A bar fills from the colour of the glow on the left of the page into the colour of
+the glow on the right, so it stands in the same pair the page does. Those two turn
+over every night, the way the drawn covers do, and a bar still running at midnight
+turns with them.
+
 ## Genres
 
 A genre is a folder, so making a genre means making a folder. **Settings →
