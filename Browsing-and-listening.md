@@ -114,6 +114,33 @@ which books belong together, not in which order — so a folder series whose fil
 carry no volume tags is exactly the case that gets the "no volume numbers" line
 until you fill some in.
 
+### All of them at once
+
+Coming across a hole is one thing; asking for the list is another. On the admin
+page, **Settings ▾ → Library and maintenance → Series with a volume missing**
+presses through every series in the collection and lists the ones with a gap:
+
+| Column | What it says |
+| --- | --- |
+| Genre | where the series lives |
+| Series | its name, with how many books you have of it — and how many of those carry no volume number |
+| Missing | the volumes nothing sits on, *book 2, book 3* |
+| Highest here | the top volume you own, so you can see how far the run gets |
+
+The widest hole comes first: six volumes missing out of eight is a different
+afternoon's shopping from one out of nine. **Pressing a row closes Settings and
+opens that series in the library**, with the genre unfolded in the left column, so
+you land where the missing book would go.
+
+It is the same counting as the line under a series head, so the same limits hold:
+nothing is asked of Google, it costs no quota and needs no key, and it can only
+speak about volumes *below* the highest one you own.
+
+Under the table, the series that carry **no volume numbers at all** are named on a
+line of their own. They are not "complete" — they are the ones no verdict could be
+given about, and leaving them out would make an empty table read as good news when
+it might only mean nobody has numbered anything.
+
 ## Searching
 
 The box beside the name at the top of the page is on both pages, and it looks in
