@@ -117,8 +117,8 @@ until you fill some in.
 ### All of them at once
 
 Coming across a hole is one thing; asking for the list is another. On the admin
-page, **Settings ▾ → Library and maintenance → Series with a volume missing**
-presses through every series in the collection and lists the ones with a gap:
+page, **Series to complete** in the left column under *Maintenance* presses
+through every series in the collection and lists the ones with a gap:
 
 | Column | What it says |
 | --- | --- |
@@ -126,11 +126,11 @@ presses through every series in the collection and lists the ones with a gap:
 | Series | its name, with how many books you have of it — and how many of those carry no volume number |
 | Missing | the volumes nothing sits on, *book 2, book 3* |
 | Highest here | the top volume you own, so you can see how far the run gets |
+| Author | whose shelf it is — the authors column beside the list holds whoever is short of something, so you can take one writer at a time |
 
-The widest hole comes first: six volumes missing out of eight is a different
-afternoon's shopping from one out of nine. **Pressing a row closes Settings and
-opens that series in the library**, with the genre unfolded in the left column, so
-you land where the missing book would go.
+**Open in library** on a row goes to that series, with its genre unfolded in the
+left column, so you land where the missing book would go. **⧉ copy** puts
+"author - series" on the clipboard to search with.
 
 It is the same counting as the line under a series head, so the same limits hold:
 nothing is asked of Google, it costs no quota and needs no key, and it can only

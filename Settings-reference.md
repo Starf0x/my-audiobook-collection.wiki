@@ -98,21 +98,12 @@ there is: the app then writes its own sensors into Home Assistant and plays book
 its media players. Nothing has to be configured on the Home Assistant side.
 See [[Home Assistant]].
 
-## Series with a volume missing
+## Series that are not complete
 
-Goes through every series in the collection and lists the ones where a volume
-number has no book on it, the widest hole first — the genre, the series, which
-volumes are gone, and the highest one you own. Pressing a row opens that series in
-the library. It reads the numbers your books already carry, so it asks Google
-nothing: no quota, no key, no waiting. It cannot know whether a book *after* your
-highest one exists. Series with no volume numbers at all are named under the
-table, because no verdict could be given about those.
+Not here any more: both answers live together in **Series to complete**, in the
+left column under *Maintenance* — what is missing between the books you already
+have, and which volumes Wikidata knows that you do not have at all.
 See [Browsing and listening](Browsing-and-listening#all-of-them-at-once).
-
-Whether a volume exists that you do not have is a different question, which
-your own files cannot answer: **Series to complete**, in the left column under
-*Maintenance*, asks Wikidata.
-See [Browsing and listening](Browsing-and-listening#does-a-volume-exist-that-you-do-not-have).
 
 ## What Google says about series
 
