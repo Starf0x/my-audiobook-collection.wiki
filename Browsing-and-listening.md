@@ -141,6 +141,31 @@ line of their own. They are not "complete" — they are the ones no verdict coul
 given about, and leaving them out would make an empty table read as good news when
 it might only mean nobody has numbered anything.
 
+### Does a volume exist that you do not have?
+
+Your own numbers cannot say. **Series to complete**, in the left column under
+*Maintenance*, asks **Wikidata**, which records the volumes of a series and their
+order. No key, no quota, and nothing is sent but the series name.
+
+It walks every series slowly, one at a time, because that is somebody's free
+service; on a large collection it runs for minutes, on the server, and you may
+close the page while it does. The pane keeps the two kinds of answer apart, and
+they are not equally certain:
+
+* **Missing between the books you have** — counted from your own numbers. Exact.
+* **Volumes Wikidata knows and you do not have** — asked of the world.
+
+It tells you three things rather than hiding them. **Which entry it took**, with
+a link: a name is not an identifier, and *The Dark Tower* is also an album, a
+film and a video game, so it picks the one whose volumes look like the books you
+already have. **When it could not tell** — a series it cannot place is listed
+with the reason, never quietly counted as complete. And **when it matched by
+title**, which it does where your books in that series carry no numbers.
+
+Their numbering is not always yours: Wikidata has *The Wind Through the Keyhole*
+as book 8 of The Dark Tower, where it reads fourth-and-a-half. What it finds is
+worth looking at, not a verdict.
+
 ## Searching
 
 The box beside the name at the top of the page is on both pages, and it looks in

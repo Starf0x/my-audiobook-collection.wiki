@@ -109,6 +109,11 @@ highest one exists. Series with no volume numbers at all are named under the
 table, because no verdict could be given about those.
 See [Browsing and listening](Browsing-and-listening#all-of-them-at-once).
 
+Whether a volume exists that you do not have is a different question, which
+your own files cannot answer: **Series to complete**, in the left column under
+*Maintenance*, asks Wikidata.
+See [Browsing and listening](Browsing-and-listening#does-a-volume-exist-that-you-do-not-have).
+
 ## What Google says about series
 
 Asks Google about the first books that have no series yet — 15, 30 or 40 of them —
