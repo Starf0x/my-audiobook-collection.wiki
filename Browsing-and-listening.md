@@ -147,6 +147,16 @@ Your own numbers cannot say. **Series to complete**, in the left column under
 *Maintenance*, asks **Wikidata**, which records the volumes of a series and their
 order. No key, no quota, and nothing is sent but the series name.
 
+It is browsed the way the library is. The **authors** column fills with whoever
+is short of something, with a count each, and clicking a name narrows the pane to
+their series. A volume you do not have is drawn as **the card it would be** —
+cover, title, author, *Series · name · book 3* — because what you want from this
+list is the thing to go and find. Those cards are dashed and dimmed and have no
+Play button, so a shelf of them never reads as part of your collection. Every
+card and every series heading carries a **⧉ copy** button, which puts
+"author - title" (or "author - series") on the clipboard, ready to paste into a
+search or a shop.
+
 It walks every series slowly, one at a time, because that is somebody's free
 service; on a large collection it runs for minutes, on the server, and you may
 close the page while it does. The pane keeps the two kinds of answer apart, and
