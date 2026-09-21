@@ -44,6 +44,7 @@ external service beyond the metadata lookup you enable yourself.
 | reorganise, throw away, or find books whose files went bad | [[Moving and deleting]] |
 | let others use it without breaking it | [[Sharing with others]] |
 | show the collection in Home Assistant, and play a book on a speaker | [[Home Assistant]] |
+| browse and play the books from Music Assistant | [[Music Assistant]] |
 | tidy up cover files, or read what a field does | [[Settings reference]] |
 | work out why something is off | [[Troubleshooting]] |
 

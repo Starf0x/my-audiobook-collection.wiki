@@ -11,5 +11,6 @@
 * [[Moving and deleting]]
 * [[Sharing with others]]
 * [[Home Assistant]]
+* [[Music Assistant]]
 * [[Settings reference]]
 * [[Troubleshooting]]
