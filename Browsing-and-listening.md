@@ -153,9 +153,12 @@ Your own numbers cannot say. **Series to complete**, in the left column under
 *Maintenance*, asks **Wikidata**, which records the volumes of a series and their
 order. No key, no quota, and nothing is sent but the series name.
 
-It is browsed the way the library is. The **authors** column fills with whoever
-is short of something, with a count each, and clicking a name narrows the pane to
-their series. A volume you do not have is drawn as **the card it would be** —
+It is browsed the way the library is, in the same three columns. The **authors**
+column fills with whoever is short of something, with a count each, and clicking
+a name narrows the pane to their series. While the check runs that column grows
+with it — an author Wikidata has just found appears without you doing anything,
+and the name you were reading stays selected. A volume you do not have is drawn
+as **the card it would be** —
 cover, title, author, *Series · name · book 3* — because what you want from this
 list is the thing to go and find. Those cards are dashed and dimmed and have no
 Play button, so a shelf of them never reads as part of your collection. Every
@@ -165,7 +168,9 @@ search or a shop.
 
 It walks every series slowly, one at a time, because that is somebody's free
 service; on a large collection it runs for minutes, on the server, and you may
-close the page while it does. The pane keeps the two kinds of answer apart, and
+close the page while it does. **What it found is kept**: restarting or updating
+the container does not lose it, and the line above the button says when it was
+last asked. The pane keeps the two kinds of answer apart, and
 they are not equally certain:
 
 * **Missing between the books you have** — counted from your own numbers. Exact.
