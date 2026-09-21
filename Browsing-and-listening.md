@@ -166,6 +166,14 @@ card and every series heading carries a **⧉ copy** button, which puts
 "author - title" (or "author - series") on the clipboard, ready to paste into a
 search or a shop.
 
+Under the copy button sits **Wikipedia ↗**, which opens in a new tab. It goes to
+the book's own page where there is one, and to Wikipedia's search for that name
+where there is not, so the button never lands you on nothing. A card that is only
+a number — *Book 3*, from your own numbering — has no title to look up, so it
+asks about the **series**: that is the page which lists the volumes, which is
+what you wanted to know anyway. Cards that Wikidata found also keep **On
+Wikidata**, where you can see the entry it chose and judge it yourself.
+
 It walks every series slowly, one at a time, because that is somebody's free
 service; on a large collection it runs for minutes, on the server, and you may
 close the page while it does. **What it found is kept**: restarting or updating
