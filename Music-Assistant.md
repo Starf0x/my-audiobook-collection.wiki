@@ -54,8 +54,9 @@ Not there:
 
 * **Podcasts** — this app has no such thing.
 * **Instant updates.** A book you add, rename or retag here reaches Music
-  Assistant on its next sync, not the moment you do it. Audiobookshelf has a live
-  channel for that which this app does not answer yet.
+  Assistant on its next sync, not the moment you do it. The live channel between
+  the two is open — Music Assistant refuses to start without one — but this app
+  sends nothing down it yet.
 * **Playlists and collections of Audiobookshelf's own kind.** Music Assistant
   asks and is told there are none, which is the truth: this app groups by folder
   and by series.
