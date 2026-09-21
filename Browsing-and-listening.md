@@ -118,27 +118,33 @@ until you fill some in.
 
 Coming across a hole is one thing; asking for the list is another. On the admin
 page, **Series to complete** in the left column under *Maintenance* presses
-through every series in the collection and lists the ones with a gap:
+through every series in the collection and shows the ones with a gap. The
+**authors** column beside it holds whoever is short of something, with a count
+each, so you can take one writer at a time.
 
-| Column | What it says |
-| --- | --- |
-| Genre | where the series lives |
-| Series | its name, with how many books you have of it — and how many of those carry no volume number |
-| Missing | the volumes nothing sits on, *book 2, book 3* |
-| Highest here | the top volume you own, so you can see how far the run gets |
-| Author | whose shelf it is — the authors column beside the list holds whoever is short of something, so you can take one writer at a time |
+Each series gets a **heading** — *Series · Wide Gap*, the sentence saying which
+volumes are gone, and two buttons — and under it **one card for every missing
+volume, one under the other**, drawn like any other book:
 
-**Open in library** on a row goes to that series, with its genre unfolded in the
-left column, so you land where the missing book would go. **⧉ copy** puts
-"author - series" on the clipboard to search with.
+* **⧉ copy** on the heading puts "author - series" on the clipboard to search
+  with; the one on a card puts "author - series 3".
+* **Open in library** goes to that series, with its genre unfolded in the left
+  column, so you land where the missing book would go.
+
+A card of this kind has no title on it, because nothing in your files knows what
+book 3 of a series is called — it reads **Book 3** and says why it is there:
+*your own books in this series run up to book 4, with nothing on 3.* Where some
+of your books in that series carry no volume number, the card says so too: what
+is missing may be one of them. They are dashed, dimmed and have no Play button,
+so a shelf of them never reads as part of your collection.
 
 It is the same counting as the line under a series head, so the same limits hold:
 nothing is asked of Google, it costs no quota and needs no key, and it can only
 speak about volumes *below* the highest one you own.
 
-Under the table, the series that carry **no volume numbers at all** are named on a
+At the end, the series that carry **no volume numbers at all** are named on a
 line of their own. They are not "complete" — they are the ones no verdict could be
-given about, and leaving them out would make an empty table read as good news when
+given about, and leaving them out would make an empty list read as good news when
 it might only mean nobody has numbered anything.
 
 ### Does a volume exist that you do not have?
