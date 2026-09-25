@@ -165,6 +165,33 @@ the field itself is left exactly as it was.
 
 **Save** stores it. **Save + write into MP3s** stores it and writes the files.
 
+### Pasting a cover
+
+A cover is the one thing about a book you cannot type, so under **Description**
+there is a box for it.
+
+1. Find the art anywhere — a shop page, a wiki, an image search.
+2. Right-click it and choose **Copy image** (not *Copy image address*: that copies
+   a link, and a link is not a picture).
+3. Press **Ctrl**+**V** in the dialog. It does not matter which field the cursor is
+   in; a clipboard with a picture on it means the picture, and text you paste into
+   a field is left alone.
+
+You can also **drop a file** on that box, or click *choose one* and pick it.
+
+**JPEG and PNG only.** Those are the two kinds an MP3 tag can carry, and the two
+this app keeps in its covers folder. Paste a WebP — which is what many sites now
+serve — and it says so plainly rather than accepting it and losing it later. Save
+the picture as a JPEG or a PNG first, or copy a different one.
+
+The new art appears at once, but **nothing is changed until you press Save**. Press
+*Cancel* and the book keeps the cover it had. **Save + write into MP3s** also puts
+the picture into the files themselves, so it travels with them to any other player.
+
+The old cover file is not deleted: like every cover this app replaces, it is left
+behind for **Tidy up unused covers** in Settings to sweep into `covers/duplicates`.
+The same goes for a picture you pasted and then cancelled.
+
 ## Books with no cover
 
 A book whose files carry no art, and no *cover.jpg* beside them, is not left as an
