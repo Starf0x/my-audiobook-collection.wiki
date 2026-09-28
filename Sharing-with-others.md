@@ -40,9 +40,17 @@ They give the name they want to listen under, a password of their own choosing
 tick for whether they know you. **No email address is asked for and none is
 kept** — you are the one who decides, and you decide by recognising the name.
 
-The request lands under **Accounts** in your left column, with a number on it
-while anything is waiting. You see the name, the words they wrote, and whether
-they claim to know you. Three buttons: *Approve*, *Refuse*, *Delete*.
+The request lands on the **Accounts** page — *Settings ▾ → Accounts and
+statistics*, or the row in your left column, which carries the number waiting.
+You see the name, the words they wrote, and whether they claim to know you.
+
+Per person there are two ticks and a delete:
+
+| | |
+| --- | --- |
+| **May listen** | the approval. Off means they cannot sign in, and every browser signed in as them is signed out. Nothing they have is lost — tick it again and they carry on |
+| **May download** | hands them whole books before they have earned them (see below) |
+| **Delete…** | the account and everything that was only about them |
 
 Once approved they sign in with the name and password they chose. That is all:
 no invitation, no link to send, nothing for you to pass on.
@@ -86,7 +94,7 @@ the date, and announced in Discord if you have a webhook set up.
 
 ## Taking an account away
 
-**Delete** on an account removes everything that was only about that person:
+**Delete…** on an account removes everything that was only about that person:
 where they were in every book, which books they had finished, their hearts, and
 any browser still signed in as them. The books themselves are untouched.
 *Suspend* is the softer one: the account stays, with everything it has, but
