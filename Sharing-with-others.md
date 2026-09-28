@@ -67,6 +67,23 @@ What they cannot do is scan, import, tag, move, delete, change settings, make a
 genre, or see the list of accounts — all of that is refused by the server, not
 merely hidden.
 
+## Levels, and who may download
+
+Every book somebody plays to the end counts towards a level: ten names from
+**Rookie** at ten books to **Audio Legend Ultimate** at a hundred. The icon sits
+beside their name with the level under it; below ten books there is nothing
+there.
+
+It counts what the app watched happen — a book ticked as listened by hand does
+not count — and it is kept apart from the listening data, so clearing a place in
+a book or unticking it never takes a finished book off the tally.
+
+**Downloading a whole book is the top level.** Below it the ⤓ is not shown, and
+the server refuses it even if something asks anyway. You can hand downloading to
+anybody at any level with **Let them download** on their account, and take it
+back the same way. Every download is listed on their account, with the title and
+the date, and announced in Discord if you have a webhook set up.
+
 ## Taking an account away
 
 **Delete** on an account removes everything that was only about that person:
