@@ -5,48 +5,83 @@ trick.
 
 | Page | For | Can |
 | --- | --- | --- |
-| `http://your-server:8523/` | everyone | browse, play, keep their own place, mark books listened |
+| `http://your-server:8523/` | everyone you have approved | browse, play, keep their own place, mark books listened, heart what they like |
 | `/admin` | you | all of that, plus scan, import, tag, move, delete, settings |
 
 ![The listening page](images/listen-page.png)
 
 The listening page is the same collection, the same shelves, the same player —
 just without a single button that changes anything. It carries an **Admin**
-button, which asks for the password and then opens the other page.
+button, which leads to the other page for whoever signed in as the administrator.
 
-## Setting the password
+## The administrator
 
-`ADMIN_PASSWORD` on the container — the Unraid template has a masked field for it
-(see [[Installing on Unraid]]). That is the only place it lives, so changing it
-means changing it there and restarting the container. Settings shows whether one
-is set; it cannot change it.
+Two things on the container, together: **`ADMIN_USER`** — the name you sign in
+with — and **`ADMIN_PASSWORD`**. The Unraid template has a field for each (see
+[[Installing on Unraid]]). That is the only place they live, so changing them
+means changing them there and restarting.
 
-Until a password is set, My Audiobook Collection behaves as a private install: whoever opens it
-can do anything. That is fine on a LAN you trust and wrong the moment you share
-the address.
+**With both empty, nothing is locked.** Whoever opens the app can do anything,
+which is the private install this started as: fine on a network you trust, wrong
+the moment the address leaves the house.
 
-Once a password is set:
+**With both set, the listening page is shut too.** Not just the admin page — a
+visitor who has no account sees a sign-in card and nothing behind it. The
+collection, the shelves and the player all wait until somebody is signed in.
 
-* every request that changes something is refused unless the browser has
-  unlocked — the buttons being out of sight is not what protects it, the server
-  is;
-* a visitor who types the admin address is sent to the listening page;
-* your browser stays unlocked for 30 days, or until you press **Lock**, which
-  appears in the header next to the user dropdown.
+## How somebody else gets in
 
-Restarting the container forgets which browsers had unlocked, so after a change
-everyone enters the new password once.
+They open the address and press **I have no account yet**:
 
-## What a listener can still do
+![Asking for an account](images/gate-ask.png)
 
-* type their name the first time on a browser, and pick it there afterwards —
-  they are never shown the names other people use
+They give the name they want to listen under, a password of their own choosing
+(at least eight characters), a sentence saying why they would like access, and a
+tick for whether they know you. **No email address is asked for and none is
+kept** — you are the one who decides, and you decide by recognising the name.
+
+The request lands under **Accounts** in your left column, with a number on it
+while anything is waiting. You see the name, the words they wrote, and whether
+they claim to know you. Three buttons: *Approve*, *Refuse*, *Delete*.
+
+Once approved they sign in with the name and password they chose. That is all:
+no invitation, no link to send, nothing for you to pass on.
+
+## Staying signed in
+
+Signing in leaves a cookie that is good for **seven days**, and it moves with
+them: every visit pushes the seven days out again, so it is seven days of *not
+listening* that ends it, not seven days since they signed in. Nobody has to sign
+in again on a tablet they use every evening.
+
+**Sign out** sits in the header beside their name.
+
+## What a listener can do, and what they cannot
+
 * play anything, and keep their own position in every book
-* tick books as listened
+* tick books as listened, and heart the ones they like — the ♥ on a cover puts a
+  book in their own **Favourites** list, and nobody else's
+* see nothing at all about where your files live on disk
 
-Their positions and their listened marks are their own. What they cannot do is
-scan, import, tag, move, delete, change settings or make a genre — all of that
-is refused by the server, not merely hidden.
+What they cannot do is scan, import, tag, move, delete, change settings, make a
+genre, or see the list of accounts — all of that is refused by the server, not
+merely hidden.
+
+## Taking an account away
+
+**Delete** on an account removes everything that was only about that person:
+where they were in every book, which books they had finished, their hearts, and
+any browser still signed in as them. The books themselves are untouched.
+*Suspend* is the softer one: the account stays, with everything it has, but
+cannot sign in until you approve it again.
+
+## Names from before accounts existed
+
+If you had listeners before version 2.7.0 they are all approved, and they carry
+no password yet. The first person to sign in with such a name chooses the
+password for it. The Accounts page marks them, so a name nobody claims is easy to
+spot and remove.
+
 
 ## Sharing it outside the house
 
