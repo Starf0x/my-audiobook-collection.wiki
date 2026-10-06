@@ -58,6 +58,30 @@ it is done.
 What it finds goes to **Broken on disk** in the left column — see
 [[Moving and deleting]].
 
+## The database's own copies
+
+Your audiobooks live on your share and survive almost anything. Everything this
+app knows *about* them does not: where each person is in each book, the accounts
+and their passwords, the levels, the hearts, what was downloaded. All of that is
+in one file, `library.db`, and the audio on disk cannot rebuild any of it.
+
+A copy is taken when the app starts and once a day after that, into a `backups`
+folder beside the database — `library-2026-10-06.db`, one per day, the last
+**seven** kept. They are on the same volume as the database, so whatever you
+already keep of your appdata takes them with it. That is the loss this is for: a
+file going wrong, rather than a disk going away. If you want them somewhere else
+as well, copy that folder off on your own schedule.
+
+Settings shows when the last copy was taken, how big it was and how many are
+kept. Read that line now and again — a backup nobody looks at is one that can
+fail quietly and be believed for months. **Back up now** takes one on the spot,
+which is worth doing before anything drastic.
+
+**To restore one**: stop the container, put the copy back next to the old one as
+`library.db` (keep the old one until you are happy), and start it again. Anything
+listened to between that copy and now is not in it; the books themselves are
+untouched either way.
+
 ## Cover files
 
 Cover images are stored in `/data/covers` under the name of the image itself, so
