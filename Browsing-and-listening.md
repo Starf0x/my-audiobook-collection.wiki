@@ -58,6 +58,14 @@ A series only shows up after a **scan**, since that is when the folders and the
 files are read. Books that were already in the library pick theirs up from a
 rescan, without their folders having to change.
 
+**A series published in parts** — `The Great Cycle / First Movement / The
+Opening` — lists its parts under it, indented, inside the genre's own fold. The
+part is the series: it is what the books are numbered against and what the gap
+line below counts. Pressing a part shows that part on its own; pressing the
+series above it shows the whole thing at once, each part under its own heading.
+[How your folders are read](How-your-folders-are-read) says which folders are
+taken for parts, and which are reported as being a level too deep instead.
+
 Genres fold their series away. The **arrow** beside a genre opens and closes it,
 and nothing else does: clicking the name selects the genre and leaves the list as
 it was. Which genres were open is remembered, so the column comes back the way

@@ -158,6 +158,11 @@ the series name. Leave it empty when there is no number. This is where a number 
 lookup got wrong is corrected, and the only place to give one to a series that came
 from your folders rather than from Google.
 
+For a book inside a **part** of a series, the number is its number within that
+part: the **Series** field shows the part, which is the folder the book is in,
+and the books of that part are ordered against each other. The series above the
+part groups them and is not numbered.
+
 Beside every field is a **⧉** button that copies what is in it to the clipboard —
 a title to paste into a shop or a search, a description to paste into something
 else. It works whether you reach the app over https or over plain `http://…`, and

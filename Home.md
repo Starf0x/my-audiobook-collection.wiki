@@ -2,7 +2,8 @@
 
 A small, self-hosted web app that turns a folder of audiobooks into a collection
 you can browse, play and keep tidy. It reads the folders you already have —
-**Genre → Author → Book**, or **Genre → Author → Series → Book**.
+**Genre → Author → Book**, **Genre → Author → Series → Book**, or, for an author
+who publishes a series in parts, **Genre → Author → Series → Part → Book**.
 
 Three things are what it is for:
 

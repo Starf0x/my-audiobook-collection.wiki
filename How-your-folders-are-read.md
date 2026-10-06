@@ -13,6 +13,13 @@ from folder names, and a scan only reads them.
 │   │       │   ├── 01 - Chapter 1.mp3
 │   │       │   └── 02 - Chapter 2.mp3
 │   │       └── The Well of Ascension
+│   ├── Jane Deep
+│   │   └── The Great Cycle              <- series
+│   │       ├── First Movement           <- a part of it
+│   │       │   ├── The Opening
+│   │       │   └── The Turning
+│   │       └── Second Movement
+│   │           └── The Return
 │   └── Patrick Rothfuss
 │       └── The Name of the Wind         <- book, no series
 └── Thriller
@@ -34,6 +41,36 @@ Everything hangs on what the folder under the author holds:
 Disc folders are recognised under a series folder too, so
 `Fantasy / Sanderson / Mistborn / The Final Empire / Disc 01…` is one book inside
 a series, not a series of discs.
+
+## A series published in parts
+
+Some authors write a series in parts, each part its own run of books. Put the
+parts under the series and the books under the parts, the way *Jane Deep* is
+above — `Fantasy / Jane Deep / The Great Cycle / First Movement / The Opening`.
+
+The **part is the series**. It is what the books are numbered against, what
+*Series to complete* counts, and what Music Assistant and Home Assistant are
+told. The series above it groups the parts and does nothing else: in the genre
+column it is a row with its parts indented under it, and pressing it shows the
+whole series at once with each part under its own heading.
+
+A folder of folders is read as a part when **both** of these hold:
+
+* every folder in it is a book — audio of its own, or disc folders. One that is
+  not means this is something else, and it is reported on *Walked past* instead
+  of becoming a series with a hole in it;
+* something beside it holds **two or more** books. One folder holding one book
+  reads just as well as a book filed a level too deep, so the folders around it
+  settle the question — and once one of them is plainly a part, a part with a
+  single book standing beside it is read as one too.
+
+One extra level and no more. A book deeper than that is still reported as *a
+folder deeper than the layout reads*, and can be filed from *Walked past*.
+
+**Two things to know.** *Move…* writes four folders, so it can take a book out of
+a part but cannot put one back in — it says so when you open it on a book that
+lives in one. And a book's number belongs to its part: *Edit metadata* numbers it
+against its own run of books, not against the whole series.
 
 Supported files: `.mp3 .m4a .m4b .ogg .flac .opus`. Writing tags works on MP3
 only; the rest are read and played as they are.

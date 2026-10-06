@@ -18,6 +18,14 @@ The *Move…* dialog prefills from the folders the book actually sits in, not fr
 the database, so moving a book without editing anything cannot quietly flatten a
 series folder away.
 
+**A book inside a part of a series** has one folder more above it than this
+dialog can write: it writes `genre / author / series / book`, four of them. So it
+can take a book *out* of a part, and it cannot put one back in — a slash typed
+into the **Series** field becomes a dash, making one folder named for both rather
+than the nesting. The dialog says so when you open it on such a book, naming the
+part it would be leaving. To put a book into a part, move its folder there on
+disk and scan.
+
 If the destination already exists, the move is refused and names the path: two
 books cannot share a folder.
 

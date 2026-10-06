@@ -87,7 +87,7 @@ it is:
 
 | It says | What to do |
 | --- | --- |
-| a folder deeper than the layout reads | the audio is below `genre / author / series / book` — a boxed set inside a series folder, for instance. Press **File this book…** on the row, or move those book folders up a level yourself |
+| a folder deeper than the layout reads | the audio is below `genre / author / series / part / book`. A series published in parts is read (see [How your folders are read](How-your-folders-are-read)), so this means either one level deeper again, or a folder whose contents are not all books — a boxed set with a stray folder in it, for instance. Press **File this book…** on the row, or move those book folders up a level yourself |
 | files this app does not read | it lists the kinds it found. `.mp3 .m4a .m4b .ogg .flac .opus` are read; `.aax` and `.wma` are not — convert them |
 | nothing to read in it | an empty folder. Nothing to do, or delete it |
 | audio outside a book folder | loose files straight in a genre or author folder. Press **File this book…** to give them a folder of their own |
