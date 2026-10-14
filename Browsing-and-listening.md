@@ -25,14 +25,39 @@ A card carries the cover, the title, the author, the series it belongs to, and:
 * a green badge listing which tags the **files themselves** carry, so metadata
   that only exists in the database is visible as such — see
   [[Metadata and tags]]
-* a **Listened** tick under the cover
+* a **Listened** tick under the cover, and on the admin page an **Unabridged**
+  tick under that — the whole book rather than a shortened reading, which nothing
+  in the files says and which is therefore yours to state. See
+  [Metadata and tags](Metadata-and-tags#unabridged)
 * the buttons: **▶ Play**, and (on the admin page) *Find metadata*,
   *Write into MP3s*, *Edit metadata*, *Move…* and *Delete…*
 
-Books of a series are grouped under a `SERIES ·` heading and sort by title;
-books without one come first.
+Every card says which series it is in — `Series · The Stormlight Archive · book
+3` — and a book that is in **none says so**, in grey italics: **No Series**.
+Absence is not a statement: cards stack, and with nothing written there the eye
+reads the last series it was told about as still applying. *Warbreaker* sat
+under *Oathbringer*'s series line and the page gave no reason to think it was not
+part of it.
+
+Where a run of books in no series begins there is a little extra space above the
+first of them. A series has a heading to separate it from what came before;
+these have none, so the gap does that job instead.
+
+### The Maintenance column shows only what is waiting
+
+Under the genres on the admin page is **Maintenance**, and every row in it is a
+job: *Needs tags*, *Needs converting*, *Converted*, *Broken on disk*, *Series to
+complete*, *Accounts*, *Not counted*. A row appears **when it has something in
+it** and is not there otherwise — a column of noughts says only that the column
+is long, and reading seven zeroes to find the one number that is not zero is work
+the page can do for you.
+
+**Import** is the exception, and is always there: it is not a count of work
+waiting. It reads **–** until you set an import folder, and it is the way to set
+one.
 
 ## Series
+
 
 A series appears under its genre in the left column, with the number of books in
 it. Clicking it opens the whole series as one list, in reading order:
@@ -131,20 +156,26 @@ through every series in the collection and shows the ones with a gap. The
 each, so you can take one writer at a time.
 
 Each series gets a **heading** — *Series · Wide Gap*, the sentence saying which
-volumes are gone, and two buttons — and under it **one card for every missing
-volume, one under the other**, drawn like any other book:
+volumes are gone, and its buttons — and under it **a list of what is missing,
+one line per volume**: the number, the title where one is known, and nothing
+else.
 
 * **⧉ copy** on the heading puts "author - series" on the clipboard to search
-  with; the one on a card puts "author - series 3".
+  with; the one on a line puts "author - series 3".
 * **Open in library** goes to that series, with its genre unfolded in the left
   column, so you land where the missing book would go.
 
-A card of this kind has no title on it, because nothing in your files knows what
-book 3 of a series is called — it reads **Book 3** and says why it is there:
-*your own books in this series run up to book 4, with nothing on 3.* Where some
-of your books in that series carry no volume number, the card says so too: what
-is missing may be one of them. They are dashed, dimmed and have no Play button,
-so a shelf of them never reads as part of your collection.
+A line from your own numbering says **title unknown** beside the number, because
+nothing in your files knows what book 3 of a series is called. The reason it is
+there is said once, on the heading: *your own books in this series run up to
+book 4, with nothing on 3* — and where some of your books in that series carry
+no volume number, that what is missing may be one of them.
+
+> It used to draw each missing volume as the **full card the book would be**,
+> cover and all. A series with eleven holes was eleven covers tall, and you
+> scrolled past pictures of books that do not exist to learn that three were
+> wanted. The question this pane answers is *which series are short, and which
+> books am I missing* — and a list answers it in the space a list takes.
 
 It is the same counting as the line under a series head, so the same limits hold:
 nothing is asked of Google, it costs no quota and needs no key, and it can only
@@ -165,22 +196,19 @@ It is browsed the way the library is, in the same three columns. The **authors**
 column fills with whoever is short of something, with a count each, and clicking
 a name narrows the pane to their series. While the check runs that column grows
 with it — an author Wikidata has just found appears without you doing anything,
-and the name you were reading stays selected. A volume you do not have is drawn
-as **the card it would be** —
-cover, title, author, *Series · name · book 3* — because what you want from this
-list is the thing to go and find. Those cards are dashed and dimmed and have no
-Play button, so a shelf of them never reads as part of your collection. Every
-card and every series heading carries a **⧉ copy** button, which puts
-"author - title" (or "author - series") on the clipboard, ready to paste into a
-search or a shop.
+and the name you were reading stays selected. Under each series heading comes
+**the list of volumes you do not have**: the number and the title Wikidata gave
+it, one to a line.
 
-Under the copy button sits **Wikipedia ↗**, which opens in a new tab. It goes to
-the book's own page where there is one, and to Wikipedia's search for that name
-where there is not, so the button never lands you on nothing. A card that is only
-a number — *Book 3*, from your own numbering — has no title to look up, so it
-asks about the **series**: that is the page which lists the volumes, which is
-what you wanted to know anyway. Cards that Wikidata found also keep **On
-Wikidata**, where you can see the entry it chose and judge it yourself.
+Every line and every series heading carries a **⧉ copy** button, which puts
+"author - title" (or "author - series") on the clipboard, ready to paste into a
+search or a shop. Where a line has a title there is **↗** beside it, opening
+**Wikipedia** in a new tab: the book's own page where there is one, and
+Wikipedia's search for that name where there is not, so it never lands you on
+nothing. A line that is only a number — from your own numbering, where no title
+is known — has nothing to look up and carries no ↗. The **Wikidata entry** is
+named once on the series heading, where you can see which one it chose and judge
+it yourself; it belongs to the series, not to each hole in it.
 
 It walks every series slowly, one at a time, because that is somebody's free
 service; on a large collection it runs for minutes, on the server, and you may
@@ -248,6 +276,25 @@ it again to pause, and the picture says which of those a click will do — **⏸
 while it is playing, **▶** otherwise. That works on a book card, on a shelf tile,
 and on the cover in the player at the bottom of the window.
 
+### Listening on your phone shows up on the desktop
+
+Your place in a book lives on the server, under your name, so listening in one
+place moves it everywhere. The page you left open at your desk picks that up:
+come back to the tab and the **Continue listening** shelf is asked for again, so
+the book you were just listening to on the phone is at the front, on the track
+you got to.
+
+It is careful about two things. Coming back to a page is **not** a press — a book
+that was paused does not start playing because you looked at the tab. And a tab
+that is **playing** keeps its own place: the shelf behind it is not allowed to
+drag the player back to where some other device thinks you are.
+
+Where a place came from is said, quietly, when it was not this page: a book
+whose position was last moved by **Music Assistant** or **Home Assistant** says
+so. A book on your row that you do not recognise is almost always one of those —
+a player signs in as one listener and writes every position under that name,
+whoever is in the room.
+
 ## The right button on a cover
 
 Right-click any cover — on a card, on a shelf tile, or the one in the player — and
@@ -291,22 +338,23 @@ still show all three columns.
 
 ## Who is listening
 
-Everything personal — where you are in each book, and which books you have
-finished — is kept per name. The first time a browser opens the app it asks for
-one, and you **type** it:
+Everything personal — where you are in each book, which books you have finished,
+and what you have hearted — is kept per person, and you **sign in** to reach it.
+A browser that has not signed in sees a sign-in card and nothing behind it: the
+shelves, the player and the counts all wait.
 
-![Who is listening](images/who-is-listening.png)
+Your name is in the header once you are in, with your level icon beside it and
+**Sign out** next to that. Signing in leaves a cookie good for seven days, and
+every visit pushes those seven days out again, so a tablet used every evening
+never asks twice.
 
-A browser is only ever offered the names it has used itself. Nobody who opens the
-address is shown a list of everyone in the house, and nobody can take over your
-place in a book with one click. Once you have typed your name that browser
-remembers it, offers it back on the next visit, and shows it in the dropdown in
-the header — where the shelves, the notes and the counts follow immediately.
+Nobody who opens the address is shown a list of everyone in the house, and
+nobody can take over your place in a book with one click. On a new phone or a
+different browser, sign in with the same name and you pick up exactly where you
+were: what you have belongs to the account, not to the device.
 
-On a browser two people share, both names appear in the dropdown once both have
-typed theirs. On a new phone or a different browser, type the same name you use
-elsewhere and you pick up exactly where you were: the positions belong to the
-name, not to the device.
+Getting an account in the first place is [[Sharing with others]] — you ask, and
+the administrator approves.
 
 ## The player
 

@@ -52,10 +52,12 @@ shown back to you as plain text.
 
 ## First run
 
-1. The page asks **Who is listening?** and will not let you past until a name
-   exists. That name is what playback positions are kept under, and it is stored
-   on the server, so the next visit — and any other browser or phone in the
-   house — can pick it from the list.
+1. The app has no administrator yet, and until it has one **nothing in it opens**.
+   The page says so and asks for a name and a password of at least eight
+   characters; that account is the one that scans the library, changes what is in
+   it and approves everybody else. It is kept in the app's own database, hashed.
+   Setting **Admin password** (and `ADMIN_USER`) on the container overrides it,
+   which is also the way back in if that password is ever forgotten.
 2. **Settings ▾ → Library and maintenance** → under *Library folders*, press **Browse…**, walk to
    `/audiobooks`, press **Use as library**, then **Save**.
    Note that you are browsing the *container's* view of the disk: `/audiobooks`,
@@ -70,7 +72,16 @@ one and tick **Is a Genre** behind each. [[Setting up your library]] explains wh
 
 ## Updating
 
-Because the container came from a user template, an update is one click.
+**The app tells you when there is one.** A **red dot appears on the icon** in the
+top-left corner, and *Settings ▾ → Library and maintenance → Version* says which
+version is running and which one is out.
+
+It stops there on Docker. Updating an image is pulling a new one, which is the
+host's job — so the Version line says exactly that instead of offering a button
+it could not honour, and the **Install the update** entry in the Settings menu is
+not shown at all. The dot is the notice; the click below is the update.
+
+Because the container came from a user template, that update is one click.
 
 * Unraid names a user template after the container it belongs to,
   `my-<container name>.xml`, and the `<Name>` inside the file has to match that

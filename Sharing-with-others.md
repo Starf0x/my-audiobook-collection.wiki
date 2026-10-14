@@ -16,18 +16,29 @@ button, which leads to the other page for whoever signed in as the administrator
 
 ## The administrator
 
-Two things on the container, together: **`ADMIN_USER`** — the name you sign in
-with — and **`ADMIN_PASSWORD`**. The Unraid template has a field for each (see
-[[Installing on Unraid]]). That is the only place they live, so changing them
-means changing them there and restarting.
+**There is always one, and until there is, nothing opens.** On a fresh install
+the first page says so and asks for a name and a password of at least eight
+characters. Not the shelves, not the player, not the settings — three routes
+answer until that account exists, and everything else refuses.
 
-**With both empty, nothing is locked.** Whoever opens the app can do anything,
-which is the private install this started as: fine on a network you trust, wrong
-the moment the address leaves the house.
+It used to be that an install with no password set ran open: whoever could reach
+the port could do anything, and nothing on screen said so. That was the private
+install this started as, and it was fine on a network you trust and wrong the
+moment the address left the house.
 
-**With both set, the listening page is shut too.** Not just the admin page — a
-visitor who has no account sees a sign-in card and nothing behind it. The
-collection, the shelves and the player all wait until somebody is signed in.
+The account you make is kept in the app's own database, hashed. You sign in with
+it like anybody else, and the **Admin** button in the header leads to the page
+that changes things.
+
+**`ADMIN_USER` and `ADMIN_PASSWORD` on the container still win.** Set them —
+the Unraid template has a field for each, and on Proxmox they are two lines in
+`/etc/my-audiobook-collection.env` — and that is the administrator, whatever is
+in the database. It is the way back in after a forgotten password: set them,
+restart, sign in.
+
+> If you are updating an install that ran open, this locks it. Nothing is lost —
+> every account, position and heart is where it was — but it asks before it
+> answers now, and the first person to open it makes the administrator.
 
 ## How somebody else gets in
 
@@ -43,6 +54,15 @@ kept** — you are the one who decides, and you decide by recognising the name.
 The request lands on the **Accounts** page — *Settings ▾ → Accounts and
 statistics*, or the row in your left column, which carries the number waiting.
 You see the name, the words they wrote, and whether they claim to know you.
+
+Every row says **when that person was last here**: *here today at 21:14*,
+*yesterday at 08:02*, *12 days ago · 02/10/2026*, or *never signed in*. The
+recent ones get the time, because on today and yesterday the date is the thing
+you already know and the hour is what you are actually asking. It is the quickest
+way to see who is really using this and who asked once and never came back.
+
+Your own name is on that page too, marked **administrator**, with the same
+counts as everybody else.
 
 Per person there are two ticks and a delete:
 
@@ -88,9 +108,15 @@ a book or unticking it never takes a finished book off the tally.
 
 **Downloading a whole book is the top level.** Below it the ⤓ is not shown, and
 the server refuses it even if something asks anyway. You can hand downloading to
-anybody at any level with **Let them download** on their account, and take it
-back the same way. Every download is listed on their account, with the title and
-the date, and announced in Discord if you have a webhook set up.
+anybody at any level with **May download** on their account, and take it back the
+same way. Every download is listed on their account, with the title and the date,
+and announced in Discord if you have a webhook set up.
+
+**That tick reaches you as well.** Every other check lets the administrator
+through, but downloading is a thing a row on this page allows — so your row is
+what allows it for you, and turning it off turns it off for you too. Your row
+offers that one tick and not *May listen*, with a sentence saying why: *May
+listen* governs signing in, and the administrator does not come in that way.
 
 ## Taking an account away
 

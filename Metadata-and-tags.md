@@ -170,6 +170,20 @@ the field itself is left exactly as it was.
 
 **Save** stores it. **Save + write into MP3s** stores it and writes the files.
 
+### Unabridged
+
+Under the **Listened** tick on a card, on the admin page, is a second one:
+**Unabridged** — the whole book, not a shortened reading of it.
+
+Nothing in the files says this. An abridged reading carries the same title, the
+same author and often the same cover as the full one, and the only way to know is
+to have been told. So it is yours to state, and it is a fact about the **book**
+rather than about one listener: the administrator ticks it and everybody sees the
+badge on the listening page.
+
+Off means **nobody has said so**, not "abridged". A collection where nothing is
+ticked is one where the question has not been asked yet.
+
 ### Pasting a cover
 
 A cover is the one thing about a book you cannot type, so under **Description**

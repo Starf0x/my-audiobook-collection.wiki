@@ -48,13 +48,25 @@ pages of thirty.
 
 ### The username is the part people get wrong
 
-It is not an account — this app has none. It is **which listener the places
-belong to**. Use the name you use in the app, or Music Assistant will keep its
-own position under a name of its own and the two will never agree. A name it
-logs in with that this app has not seen simply becomes a new listener, exactly
-as typing one into the page would; if you see a second name appear in the app's
-list, that is what happened, and the fix is to correct the username in Music
-Assistant.
+It is **which listener the places belong to**. Use the name you use in the app,
+or Music Assistant will keep its own position under a name of its own and the
+two will never agree.
+
+**One provider is one listener, for everybody.** Music Assistant signs in once,
+with one name, and every position it reports afterwards lands on that name —
+whoever is in the room. Set it up with your name and the book your son listens
+to on the kitchen speaker turns up in **your** Continue listening, because as
+far as this app can tell, you listened to it.
+
+The app cannot do better than record it. Nothing in a Music Assistant request
+says who pressed play: identity is fixed at login and nothing afterwards
+revisits it. The remedy is on the Music Assistant side — **one Audiobookshelf
+provider per person**, each with that person's name, which Music Assistant
+supports. Then each one's places land on their own name.
+
+If a book is already on your row that way, untick **Listened** on your own card
+to clear it. Asking the other person to mark it listened does nothing: it is
+your row that holds the place.
 
 ## What you get
 

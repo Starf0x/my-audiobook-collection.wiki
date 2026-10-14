@@ -2,6 +2,7 @@
 
 * [[Home]]
 * [[Installing on Unraid]]
+* [[Installing on Proxmox]]
 * [[Setting up your library]]
 * [[How your folders are read]]
 * [[Browsing and listening]]

@@ -24,8 +24,9 @@ otherwise. See [[Converting to MP3]].
 every book — including while you walk around its own pages. See
 [[Browsing and listening]].
 
-It runs as one Docker container with an SQLite database. No account, no cloud, no
-external service beyond the metadata lookup you enable yourself.
+It runs as one Docker container, or in a Proxmox container made by one command,
+with an SQLite database beside it. No cloud, no external service beyond the
+metadata lookup you enable yourself.
 
 ![My Audiobook Collection](images/home.png)
 
@@ -33,7 +34,9 @@ external service beyond the metadata lookup you enable yourself.
 
 | If you want to… | Read |
 | --- | --- |
-| get it running on your server | [[Installing on Unraid]] |
+| get it running on your server, in Docker | [[Installing on Unraid]] |
+| get it running on Proxmox, in a container of its own | [[Installing on Proxmox]] |
+| take a newer version when one is out | [Installing on Proxmox](Installing-on-Proxmox#updating) |
 | point it at your audiobooks | [[Setting up your library]] |
 | know how your folders are interpreted | [[How your folders are read]] |
 | find a book by anything you remember about it | [Browsing and listening](Browsing-and-listening#searching) |
@@ -52,9 +55,11 @@ external service beyond the metadata lookup you enable yourself.
 ## The five-minute version
 
 1. Start the container with your audiobooks mounted at `/audiobooks` and a folder
-   for its database at `/data`.
-2. Open `http://your-server:8523`. It asks who is listening — that name is how
-   your playback positions are kept apart from everyone else's.
+   for its database at `/data`. On Proxmox, one command does all of that —
+   [[Installing on Proxmox]].
+2. Open `http://your-server:8523`. It has no administrator yet, so nothing in it
+   opens until you make one: a name and a password of at least eight characters.
+   That account is the one that approves everybody else.
 3. **Settings ▾ → Library and maintenance** → add `/audiobooks` as a library
    folder → **Save**.
 4. **Scan library**. The bar at the bottom counts the books as it finds them.
@@ -73,9 +78,10 @@ The old addresses, `/listen.html` and `/index.html`, still answer with a redirec
 so a bookmark or a link you handed out keeps working. On either page, the name of
 the app in the header leads back to the shelves.
 
-Set an admin password and the first page is closed to everyone who has not
-unlocked it — not by hiding buttons, but by the server refusing the requests.
-See [[Sharing with others]].
+Both pages are closed to anybody who has not signed in — not by hiding buttons,
+but by the server refusing the requests. There is always an administrator: on a
+fresh install the first page asks you to make one, and until one exists nothing
+in the app answers at all. See [[Sharing with others]].
 
 ## What it does not do
 

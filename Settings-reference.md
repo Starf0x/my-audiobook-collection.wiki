@@ -25,10 +25,38 @@ Saving a changed list starts a scan by itself.
 
 ## Admin password
 
-Not set here: the password is `ADMIN_PASSWORD` on the container, and the Unraid
-template has a masked field for it. This section says so, and the line underneath
-says where you stand — a password is set, or none is and anyone who opens the app
-can change everything. See [[Sharing with others]].
+Not set here. There is always an administrator: on a fresh install the first page
+asks you to make one, and the password you choose is kept in the app's own
+database, hashed. `ADMIN_USER` and `ADMIN_PASSWORD` on the container override
+that — the Unraid template has a masked field, and on Proxmox they are two lines
+in `/etc/my-audiobook-collection.env` — which is the way back in after a
+forgotten password. This section says which of the two is in force.
+See [[Sharing with others]].
+
+## Version
+
+Which version is answering, whether a newer one is out, and — where this install
+can take one — a button to install it.
+
+GitHub is asked for the repository's tags at most **once an hour**, and after a
+failure it waits ten minutes before trying again rather than asking on every page
+load. **Check for a newer version** asks it there and then.
+
+When there is one, a **red dot appears on the icon** in the top-left corner and
+**Install the update** appears in the **Settings ▾** menu, so you do not have to
+open this page to find out. Both go away again once there is nothing to install.
+
+What is offered depends on how the app was installed:
+
+| | |
+| --- | --- |
+| a Proxmox container | **Install it**. The app stops for a moment and comes back on the new version; the page waits, says *Updated to v…*, and reloads. See [Installing on Proxmox](Installing-on-Proxmox#updating) |
+| a Docker image | the two commands to pull a new one. Updating an image is the host's job and not something the app could do |
+| a plain checkout | the same update as the container's, by hand, in the two commands it prints |
+
+If an update went wrong, the line here says so the next time you look: the
+updater restarts the page that asked for it, so it leaves a note behind instead
+of answering.
 
 ## Genres
 
@@ -153,7 +181,7 @@ root and every folder it makes will be one you cannot write in yourself; see
 | Variable | What it does |
 | --- | --- |
 | `GOOGLE_API_KEY` | the Google Books key, used by every lookup. It lives on the container and nowhere else — there is no field for it here, so there is no second copy to drift out of step, and it survives an emptied appdata folder |
-| `ADMIN_PASSWORD` | the password that guards every change; changing it means changing it here and restarting |
+| `ADMIN_USER` / `ADMIN_PASSWORD` | the administrator, overriding the one kept in the database. Set them together; changing them means changing them here and restarting. The way back in after a forgotten password |
 | `PORT` | the port inside the container, 8523 by default |
 | `DATA_DIR` | where the database and covers live, `/data` by default |
 | `PUID` / `PGID` | the user the app writes as — 99 and 100 on Unraid. Without them it writes as root, and the folders it creates are ones you cannot write in |

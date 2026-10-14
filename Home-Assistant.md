@@ -111,8 +111,8 @@ rest_command:
 ```
 
 With no book named, that plays the first unfinished book of the queue from where it
-stopped. The `token` is the container's `HA_TOKEN` (see below) — or leave both out
-if you have set no admin password and no token.
+stopped. The `token` is the container's `HA_TOKEN` (see below) — leave it out if
+you have set no `HA_TOKEN`, and these addresses answer without one.
 
 ## If you would rather Home Assistant asked
 

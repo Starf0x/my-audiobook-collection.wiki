@@ -20,6 +20,17 @@ One book at a time is converted from the list, or with **⤳ Convert to MP3…**
 the menu on its cover (right-click it, or hold it on a phone). That item is only
 offered on a book that is not already MP3.
 
+### While it runs
+
+A bar at the bottom says which chapter it is on. Converting a long `.m4b` takes
+minutes, and it happens **on the server**: you may close the page, walk away,
+or open the app on another device, and it carries on. Come back and the page
+picks the job up again and follows it to the end.
+
+*Convert to MP3…* is refused on a book while a conversion is running, and says
+so rather than quietly starting a second one over the top of the first.
+
+
 ## A chapter becomes a track
 
 This is the part worth understanding, because it is what makes the result a
